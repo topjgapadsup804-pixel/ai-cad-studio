@@ -3,40 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DraftPro Studio — Architectural AutoCAD Drafting &amp; 3D Spatial Models</title>
-  <meta name="description" content="Convert field sketches, builder PDFs, and legacy plans into layered AutoCAD 2018 DWGs, A3 construction sets, and standalone WebGL 3D spatial models in 48–72 hours. Fixed schedule of fees from $120 USD." />
+  <title>DraftPro Studio — Free Browser 2D CAD &amp; 3D Floor Plan Workspace</title>
+  <meta name="description" content="Free, no-login architectural 2D floor plan and 3D spatial workspace in your browser. Trace floor plan images, check dimensions, explore 3D walkthroughs, and export AutoCAD DXF and A3 PDF sets." />
   <link rel="canonical" href="https://topjgapadsup804-pixel.github.io/ai-cad-studio/en.html" />
   <link rel="alternate" hreflang="en" href="https://topjgapadsup804-pixel.github.io/ai-cad-studio/en.html" />
   <link rel="alternate" hreflang="zh-Hant" href="https://topjgapadsup804-pixel.github.io/ai-cad-studio/" />
-  <meta property="og:title" content="DraftPro Studio — Architectural AutoCAD &amp; 3D Spatial Models" />
-  <meta property="og:description" content="Production CAD drafting and standalone 3D browser models for interior design practices, contractors, and property teams. Fixed pricing from $120 USD." />
+  <meta property="og:title" content="DraftPro Studio — Free 2D CAD &amp; 3D Floor Plan Workspace" />
+  <meta property="og:description" content="Draw architectural floor plans, trace sketches with two-point scale calibration, walk in 3D, and export DXF &amp; A3 PDF directly in your browser—free, with no login." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://topjgapadsup804-pixel.github.io/ai-cad-studio/en.html" />
   <meta property="og:image" content="https://topjgapadsup804-pixel.github.io/ai-cad-studio/assets/plan-en.png" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "DraftPro Studio — Architectural AutoCAD Redraw & 3D Floor Plan Service",
-    "provider": {
-      "@type": "Organization",
-      "name": "DraftPro Studio",
-      "email": "topjgapadsup804@gmail.com",
-      "url": "https://topjgapadsup804-pixel.github.io/ai-cad-studio/"
-    },
-    "serviceType": "Architectural CAD Drafting & 3D Spatial Modeling",
-    "areaServed": "Worldwide",
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Schedule of Drafting Fees",
-      "itemListElement": [
-        { "@type": "Offer", "name": "Single Sheet CAD Redraw", "price": "120", "priceCurrency": "USD" },
-        { "@type": "Offer", "name": "2D CAD + Interactive 3D Spatial Model", "price": "300", "priceCurrency": "USD" },
-        { "@type": "Offer", "name": "Monthly Studio Drafting Retainer", "price": "890", "priceCurrency": "USD" }
-      ]
-    }
-  }
-  </script>
   <style>
     :root {
       --paper: #F6F4EF;
@@ -79,7 +55,7 @@
       font-family: var(--mono); font-size: 0.72rem; color: var(--muted);
       letter-spacing: 0.04em; border-left: 1px solid var(--rule-strong); padding-left: 12px;
     }
-    .nav { display: flex; align-items: center; gap: 24px; font-size: 0.88rem; color: var(--ink-2); }
+    .nav { display: flex; align-items: center; gap: 22px; font-size: 0.88rem; color: var(--ink-2); }
     .nav a:hover { color: var(--ink); }
     .lang-switch {
       font-family: var(--mono); font-size: 0.76rem; padding: 3px 8px;
@@ -150,61 +126,15 @@
     .sec-title { font-family: var(--serif); font-weight: 400; font-size: clamp(1.55rem, 2.6vw, 2.1rem); line-height: 1.25; color: var(--ink); }
     .sec-desc { color: var(--ink-2); font-size: 0.94rem; }
 
-    .ledger { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule-strong); background: var(--vellum); }
-    .ledger-hdr {
-      display: grid; grid-template-columns: 2.3fr 3.6fr 1.2fr 1.8fr;
-      padding: 11px 20px; background: var(--paper-tint); border-bottom: 1px solid var(--rule-strong);
-      font-family: var(--mono); font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em;
+    .cap-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      border-top: 2px solid var(--ink); border-left: 1px solid var(--rule);
+      background: var(--vellum);
     }
-    .ledger-row {
-      display: grid; grid-template-columns: 2.3fr 3.6fr 1.2fr 1.8fr;
-      padding: 26px 20px; border-bottom: 1px solid var(--rule); gap: 20px; align-items: start;
-    }
-    .ledger-row:last-child { border-bottom: none; }
-    .ledger-code { font-family: var(--mono); font-size: 0.74rem; color: var(--terracotta); margin-bottom: 4px; }
-    .ledger-name { font-size: 1.06rem; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
-    .ledger-fit { font-size: 0.84rem; color: var(--muted); }
-    .ledger-deliverables { list-style: none; font-size: 0.88rem; color: var(--ink-2); }
-    .ledger-deliverables li { padding: 3px 0; display: flex; gap: 8px; }
-    .ledger-deliverables li::before { content: "—"; color: var(--muted); }
-    .ledger-turnaround { font-family: var(--mono); font-size: 0.84rem; color: var(--ink-2); padding-top: 2px; }
-    .ledger-turnaround span { display: block; font-family: var(--sans); font-size: 0.78rem; color: var(--muted); margin-top: 3px; }
-    .ledger-fee { text-align: right; }
-    .ledger-price { font-family: var(--mono); font-size: 1.35rem; font-weight: 700; color: var(--ink); }
-    .ledger-unit { font-size: 0.8rem; color: var(--muted); display: block; margin-bottom: 12px; }
-
-    .worksheet { display: grid; grid-template-columns: 6fr 6fr; gap: 36px; align-items: start; }
-    .ws-controls { background: var(--vellum); border: 1px solid var(--rule-strong); border-radius: 3px; padding: 28px; }
-    .field { margin-bottom: 22px; }
-    .field:last-child { margin-bottom: 0; }
-    .field label { display: flex; justify-content: space-between; font-weight: 600; font-size: 0.88rem; margin-bottom: 8px; color: var(--ink); }
-    select {
-      width: 100%; background: #fff; color: var(--ink); border: 1px solid var(--rule-strong);
-      border-radius: 2px; padding: 10px 12px; font-size: 0.9rem; font-family: var(--sans);
-    }
-    select:focus { outline: none; border-color: var(--ink); }
-    input[type="range"] { width: 100%; accent-color: var(--ink); }
-    .addon-list { display: grid; gap: 8px; }
-    .addon-item {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 9px 12px; border: 1px solid var(--rule); background: var(--paper); border-radius: 2px; cursor: pointer; font-size: 0.87rem;
-    }
-    .addon-item:hover { border-color: var(--rule-strong); }
-    .addon-left { display: flex; align-items: center; gap: 9px; }
-    .addon-cost { font-family: var(--mono); font-size: 0.8rem; color: var(--ink-2); }
-
-    .ws-slip { background: var(--vellum); border: 1px solid var(--ink); border-radius: 3px; padding: 28px; }
-    .slip-hdr { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 12px; border-bottom: 1px solid var(--ink); margin-bottom: 16px; }
-    .slip-hdr strong { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.06em; }
-    .slip-hdr span { font-family: var(--mono); font-size: 0.74rem; color: var(--muted); }
-    .slip-lines { font-size: 0.86rem; border-bottom: 1px solid var(--rule-strong); padding-bottom: 14px; margin-bottom: 16px; }
-    .slip-line { display: flex; justify-content: space-between; padding: 5px 0; color: var(--ink-2); }
-    .slip-line b { font-family: var(--mono); font-weight: 600; color: var(--ink); }
-    .slip-total-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
-    .slip-total-row span { font-weight: 700; font-size: 0.92rem; }
-    .slip-total { font-family: var(--mono); font-size: 1.9rem; font-weight: 700; color: var(--ink); }
-    .slip-terms { font-size: 0.8rem; color: var(--muted); margin-bottom: 20px; }
-    .slip-actions { display: grid; gap: 8px; }
+    .cap-item { padding: 28px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+    .cap-code { font-family: var(--mono); font-size: 0.74rem; color: var(--terracotta); margin-bottom: 6px; }
+    .cap-item h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .cap-item p { font-size: 0.88rem; color: var(--ink-2); line-height: 1.7; }
 
     .split-2 { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; }
     .steps-list { list-style: none; border-top: 1px solid var(--rule-strong); }
@@ -221,18 +151,11 @@
     details[open] summary::after { content: "−"; }
     details p { margin-top: 10px; font-size: 0.88rem; color: var(--ink-2); max-width: 62ch; }
 
-    .commission { padding: 64px 0; background: var(--paper-tint); border-bottom: 1px solid var(--rule-strong); }
-    .commission-grid { display: grid; grid-template-columns: 6fr 6fr; gap: 36px; align-items: center; }
-    .commission-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
     footer { padding: 28px 0; font-size: 0.8rem; color: var(--muted); }
     .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; width: 100%; }
 
     @media (max-width: 920px) {
-      .hero-grid, .sec-head, .worksheet, .split-2, .commission-grid { grid-template-columns: 1fr; gap: 28px; }
-      .ledger-hdr { display: none; }
-      .ledger-row { grid-template-columns: 1fr; gap: 12px; }
-      .ledger-fee { text-align: left; }
-      .commission-links { justify-content: flex-start; }
+      .hero-grid, .sec-head, .cap-grid, .split-2 { grid-template-columns: 1fr; gap: 28px; }
       .brand-sub, .nav a:not(.lang-switch):not(.btn) { display: none; }
       .sheet-titleblock { grid-template-columns: 1fr 1fr; }
     }
@@ -243,15 +166,13 @@
     <div class="wrap topbar">
       <div class="brand-lockup">
         <a href="en.html" class="brand-mark">DRAFT<b>PRO</b></a>
-        <span class="brand-sub">ARCHITECTURAL CAD &amp; 3D STUDIO</span>
+        <span class="brand-sub">OPEN ARCHITECTURAL 2D/3D PLANNER</span>
       </div>
       <nav class="nav">
-        <a href="demo-en.html">Interactive Drawing</a>
-        <a href="#schedule">Fee Schedule</a>
-        <a href="#worksheet">Estimate</a>
-        <a href="#process">Process</a>
-        <a href="index.html" class="lang-switch">繁體 / TWD</a>
-        <a href="#contact" class="btn btn-ink btn-sm">Commission</a>
+        <a href="#features">Capabilities</a>
+        <a href="#guide">How It Works</a>
+        <a href="index.html" class="lang-switch">繁體中文</a>
+        <a href="demo-en.html" class="btn btn-ink btn-sm">Launch Free Workspace</a>
       </nav>
     </div>
   </header>
@@ -260,27 +181,27 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="spec-kicker">DWG 2018 · A3 1:50 · WEBGL 2D/3D</div>
-          <h1>From Field Sketch to Standardized AutoCAD DWG &amp; 3D Spatial Model in 48 Hours</h1>
+          <div class="spec-kicker">FREE · NO LOGIN · DWG/DXF &amp; 3D WEBGL</div>
+          <h1>Free Browser 2D CAD &amp; 3D Floor Plan Workspace — No Account Required</h1>
           <p class="hero-lead">
-            Production drafting support for interior design practices, general contractors, and property teams. We reconstruct measured sketches and legacy PDFs into layered AutoCAD DWGs alongside a standalone single-file 3D browser model with toggleable furniture, ceiling, and MEP routing.
+            Open your browser and start drafting immediately. Trace floor plan photos with two-point scale calibration, edit true bearing and partition wall thicknesses, explore 3D walkthroughs and MEP routing, and export AutoCAD DXF and A3 PDF drawing sets for free.
           </p>
           <div class="hero-actions">
-            <a href="demo-en.html" class="btn btn-ink">Open 1,076 sq ft Live Drawing</a>
-            <a href="#worksheet" class="btn btn-paper">Calculate Project Fee</a>
+            <a href="demo-en.html" class="btn btn-ink">Launch 2D/3D Workspace</a>
+            <a href="demo.html" class="btn btn-paper">開啟繁體中文版</a>
           </div>
           <dl class="spec-strip">
             <div class="spec-cell">
-              <dt>240 / 120 mm</dt>
-              <dd>True structural bearing &amp; interior partition wall thicknesses</dd>
+              <dt>No Sign-Up</dt>
+              <dd>Explore the 1,076 sq ft sample or start a blank canvas instantly</dd>
             </div>
             <div class="spec-cell">
-              <dt>AIA / ISO Layers</dt>
-              <dd>Clean lineweights, unlocked blocks, A3 sheet formatting</dd>
+              <dt>Metric &amp; Imperial</dt>
+              <dd>Live mm / cm / ft-in scale converter and dual m² / sq ft area</dd>
             </div>
             <div class="spec-cell">
-              <dt>50 / 50 Milestone</dt>
-              <dd>Verify live 2D/3D preview before settling final balance</dd>
+              <dt>Full Open Exports</dt>
+              <dd>AutoCAD DXF, A3 PDF sets, CSV takeoff, 3D renders &amp; 720° pano</dd>
             </div>
           </dl>
         </div>
@@ -289,7 +210,7 @@
           <div class="sheet-bar">
             <div class="sheet-tabs" role="tablist">
               <button type="button" class="active" data-plate="assets/plan-en.png" data-alt="100 sqm 3BR/2BA Architectural 2D Floor Plan">2D Floor Plan</button>
-              <button type="button" class="data-3d-btn" data-plate="assets/maquette-3d.png" data-alt="100 sqm 3BR/2BA Architectural 3D Cutaway Maquette">3D Cutaway Model</button>
+              <button type="button" data-plate="assets/maquette-3d.png" data-alt="100 sqm 3BR/2BA Architectural 3D Cutaway Maquette">3D Cutaway Model</button>
             </div>
             <a href="demo-en.html" class="sheet-open">Launch Workspace ↗</a>
           </div>
@@ -297,247 +218,97 @@
             <img id="heroPlateImg" src="assets/plan-en.png" alt="100 sqm 3BR/2BA Architectural 2D Floor Plan" />
           </div>
           <div class="sheet-titleblock">
-            <div>SHEET NO.<strong>A-101 / 3BR-2BA RESIDENCE</strong></div>
+            <div>SHEET NO.<strong>A-101 / 3BR-2BA SAMPLE</strong></div>
             <div>NET AREA<strong>100.01 m² (1,076 SQ FT)</strong></div>
-            <div>CLEARANCE QA<strong>0 CONFLICTS</strong></div>
+            <div>ACCESS<strong>100% FREE · NO LOGIN</strong></div>
             <div>SCALE / UNIT<strong>1:50 (MM)</strong></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="schedule">
+    <section id="features">
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <div class="sec-num">01 / Schedule of Services</div>
-            <h2 class="sec-title">Drafting Scope &amp; Fixed Fee Schedule</h2>
+            <div class="sec-num">01 / Capabilities</div>
+            <h2 class="sec-title">Complete floor plan, MEP &amp; 3D tools — completely open</h2>
           </div>
-          <p class="sec-desc">Transparent per-sheet and per-unit fees rather than open-ended hourly billing. Every deliverable undergoes automated spatial and MEP clearance checks.</p>
+          <p class="sec-desc">Everything runs locally in your browser with zero paywalls, zero sign-up barriers, and full file ownership.</p>
         </div>
 
-        <div class="ledger">
-          <div class="ledger-hdr">
-            <div>Item &amp; Scope</div>
-            <div>Deliverables &amp; Drafting Standards</div>
-            <div>License / Turnaround</div>
-            <div style="text-align:right;">Fixed Fee</div>
+        <div class="cap-grid">
+          <div class="cap-item">
+            <div class="cap-code">01 / CAD GEOMETRY &amp; UNDERLAY</div>
+            <h3>True Wall Thicknesses &amp; Underlay Tracing</h3>
+            <p>Distinguish structural bearing walls (240/200mm) from interior partitions (120mm). Import any floor plan image and calibrate exact scale with two clicks.</p>
           </div>
-
-          <div class="ledger-row" style="background:#FAF7F0;">
-            <div>
-              <div class="ledger-code">SELF-SERVE PRO</div>
-              <div class="ledger-name">Web CAD &amp; 3D Workspace (Lifetime License)</div>
-              <div class="ledger-fit">For designers and homeowners who prefer to draw their own plans (blank canvas &amp; underlay tracing free without login)</div>
-            </div>
-            <ul class="ledger-deliverables">
-              <li>Free blank canvas authoring, two-point underlay scale calibration, metric/imperial converter &amp; live 3D walk</li>
-              <li>Unlocks editable AutoCAD DXF exports (Standard / 4-tier Interior / MEP) + full A3 Construction PDF set</li>
-              <li>Unlocks itemized Cost Estimate CSV export, Path-Tracing photorealistic render, and 720° VR panorama</li>
-            </ul>
-            <div class="ledger-turnaround">Instant Key<span>One-time · Zero monthly fees</span></div>
-            <div class="ledger-fee">
-              <span class="ledger-price">$19 USD</span>
-              <span class="ledger-unit">lifetime license (no subscription)</span>
-              <a href="demo-en.html" class="btn btn-ink btn-sm">Launch Workspace</a>
-            </div>
+          <div class="cap-item">
+            <div class="cap-code">02 / IMPERIAL &amp; METRIC SCALE</div>
+            <h3>Live ft-in Converter &amp; Dual Area Readout</h3>
+            <p>Inspect any selected door, window, or cabinet in millimeters, centimeters, and architectural feet-inches, with one-click standard ADA doorway presets.</p>
           </div>
-
-          <div class="ledger-row">
-            <div>
-              <div class="ledger-code">ITEM 01</div>
-              <div class="ledger-name">Single Sheet CAD Redraw</div>
-              <div class="ledger-fit">Field survey digitization, legacy plan cleanup, permit floor plans, or stair details</div>
-            </div>
-            <ul class="ledger-deliverables">
-              <li>Hand sketch, PDF, or scan drafted to scale in AutoCAD 2018+ DWG</li>
-              <li>Organized wall, door/window, fixture, and dimension layers</li>
-              <li>Editable DWG source file + print-ready A3 PDF sheet</li>
-            </ul>
-            <div class="ledger-turnaround">48 Hours<span>Includes 2 revisions</span></div>
-            <div class="ledger-fee">
-              <span class="ledger-price">$120 USD</span>
-              <span class="ledger-unit">per sheet</span>
-              <a href="#contact" class="btn btn-paper btn-sm">Commission</a>
-            </div>
+          <div class="cap-item">
+            <div class="cap-code">03 / 3D WALKTHROUGH &amp; MEP X-RAY</div>
+            <h3>Real-Time 3D Walk, MEP Routing &amp; Path Tracing</h3>
+            <p>Toggle between 2D plan, split view, and 3D cutaway or first-person walkthrough with electrical/plumbing X-ray, sunlight study, path tracing, and 720° panoramas.</p>
           </div>
-
-          <div class="ledger-row">
-            <div>
-              <div class="ledger-code">ITEM 02</div>
-              <div class="ledger-name">2D Plan + Interactive 3D Spatial Model</div>
-              <div class="ledger-fit">Client design presentations, renovation feasibility, and property marketing</div>
-            </div>
-            <ul class="ledger-deliverables">
-              <li>Complete dimensioned 2D floor plan in DWG and DXF formats</li>
-              <li>Standalone single-file 3D HTML workspace (bird's-eye, first-person walk, sun study)</li>
-              <li>Toggleable layout, MEP electrical/plumbing, reflected ceiling, and flooring layers</li>
-              <li>Includes itemized quantity takeoff schedule (CSV) + A3 PDF set</li>
-            </ul>
-            <div class="ledger-turnaround">72 Hours<span>Includes 3 revisions</span></div>
-            <div class="ledger-fee">
-              <span class="ledger-price">$300 USD</span>
-              <span class="ledger-unit">per unit (up to 1,200 sq ft)</span>
-              <a href="#contact" class="btn btn-ink btn-sm">Commission</a>
-            </div>
-          </div>
-
-          <div class="ledger-row">
-            <div>
-              <div class="ledger-code">ITEM 03</div>
-              <div class="ledger-name">Studio Monthly Drafting Retainer</div>
-              <div class="ledger-fit">Dedicated production capacity for active interior &amp; architectural practices</div>
-            </div>
-            <ul class="ledger-deliverables">
-              <li>Up to 10 standardized construction sheets or millwork details per month</li>
-              <li>Includes 2 full 2D + 3D interactive spatial models per month</li>
-              <li>Synchronized with your practice's title block, CTB plot style, and layer naming</li>
-            </ul>
-            <div class="ledger-turnaround">24h Priority<span>Dedicated queue</span></div>
-            <div class="ledger-fee">
-              <span class="ledger-price">$890 USD</span>
-              <span class="ledger-unit">per month</span>
-              <a href="#contact" class="btn btn-paper btn-sm">Inquire</a>
-            </div>
+          <div class="cap-item">
+            <div class="cap-code">04 / OPEN EXPORTS</div>
+            <h3>Free AutoCAD DXF, A3 PDF Sets &amp; CSV Takeoff</h3>
+            <p>Export layered DXF drawings (3-tier, 4-tier interior, and MEP), full A3 construction PDF sets, and itemized quantity takeoff spreadsheets directly to your machine.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="worksheet">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="sec-num">02 / Fee Worksheet</div>
-            <h2 class="sec-title">Project Fee Calculator</h2>
-          </div>
-          <p class="sec-desc">Select your required deliverables and floor area below to generate an itemized fee slip ready for email or form submission.</p>
-        </div>
-
-        <div class="worksheet">
-          <div class="ws-controls">
-            <div class="field">
-              <label for="serviceType"><span>1. Primary Deliverable</span></label>
-              <select id="serviceType">
-                <option value="120" data-days="2">Single Sheet AutoCAD Redraw ($120)</option>
-                <option value="300" data-days="3" selected>2D CAD Plan + Interactive 3D Spatial Model ($300)</option>
-                <option value="520" data-days="5">Full Interior Construction Set: Plan/RCP/MEP/Elevations ($520)</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="areaRange">
-                <span>2. Net Floor Area</span>
-                <strong id="areaLabel" style="font-family:var(--mono);">1,000 sq ft (~93 m²)</strong>
-              </label>
-              <input id="areaRange" type="range" min="400" max="4000" step="200" value="1000" />
-            </div>
-
-            <div class="field">
-              <label><span>3. Supplemental Sheets &amp; Priority</span></label>
-              <div class="addon-list">
-                <label class="addon-item">
-                  <span class="addon-left"><input type="checkbox" class="addon" value="80" data-label="Electrical & Plumbing (MEP) Routing Sheet" /> Electrical &amp; Plumbing (MEP) Sheet</span>
-                  <span class="addon-cost">+$80</span>
-                </label>
-                <label class="addon-item">
-                  <span class="addon-left"><input type="checkbox" class="addon" value="65" data-label="Stair Section or Custom Millwork Details" /> Stair / Custom Millwork Detail Sheet</span>
-                  <span class="addon-cost">+$65</span>
-                </label>
-                <label class="addon-item">
-                  <span class="addon-left"><input type="checkbox" class="addon" value="95" data-label="24-Hour Rush Priority Delivery" /> 24-Hour Priority Turnaround</span>
-                  <span class="addon-cost">+$95</span>
-                </label>
-              </div>
-            </div>
-          </div>
-
-          <div class="ws-slip">
-            <div class="slip-hdr">
-              <strong>ESTIMATE SUMMARY</strong>
-              <span id="quoteMeta">Turnaround: 3 business days</span>
-            </div>
-            <div class="slip-lines" id="slipLines"></div>
-            <div class="slip-total-row">
-              <span>Estimated Total</span>
-              <div class="slip-total" id="quoteTotal">$300 USD</div>
-            </div>
-            <div class="slip-terms">Terms: 50% deposit initiates drafting; remaining 50% due upon approval of online 2D/3D preview prior to DWG/HTML release.</div>
-            <div id="quoteSummary" hidden></div>
-            <div class="slip-actions">
-              <a id="emailInquiryLink" href="mailto:topjgapadsup804@gmail.com" class="btn btn-ink">Send Estimate via Email</a>
-              <button type="button" class="btn btn-paper" id="copyQuoteBtn">Copy Summary Text</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="process">
+    <section id="guide" style="border-bottom:none;">
       <div class="wrap split-2">
         <div>
-          <div class="sec-num">03 / Workflow &amp; Verification</div>
-          <h2 class="sec-title" style="margin-bottom:24px;">Three-Stage Delivery</h2>
+          <div class="sec-num">02 / Quick Start</div>
+          <h2 class="sec-title" style="margin-bottom:24px;">Start in three steps</h2>
           <ol class="steps-list">
             <li>
               <span class="step-no">01</span>
               <div>
-                <h3>Submit Field Sketch &amp; Reference Span</h3>
-                <p>Send a photo of your measured sketch, builder brochure, or PDF with at least one known dimension. Schedule and fixed fee are confirmed within 2 hours.</p>
+                <h3>Open Sample or Blank Canvas</h3>
+                <p>Explore the pre-built 1,076 sq ft 3BR/2BA residence, or click "+ Blank Plan" / "Trace Underlay" in the top bar to draft your own space immediately.</p>
               </div>
             </li>
             <li>
               <span class="step-no">02</span>
               <div>
-                <h3>Online 2D/3D Preview &amp; Redline Review</h3>
-                <p>Inspect wall thicknesses, door swings, and circulation clearances directly in the browser. Any dimensional discrepancy against your brief is revised at no charge.</p>
+                <h3>Draft Walls, Furniture &amp; MEP</h3>
+                <p>Place doors, windows, furniture, and electrical/plumbing points across dedicated layout, ceiling, flooring, and demolition layers.</p>
               </div>
             </li>
             <li>
               <span class="step-no">03</span>
               <div>
-                <h3>Final Settlement &amp; Source Handover</h3>
-                <p>Upon sign-off, receive unencrypted AutoCAD 2018+ DWG files, A3 PDF sheets, and the standalone single-file 3D HTML model.</p>
+                <h3>Inspect in 3D &amp; Export Locally</h3>
+                <p>Walk through your layout in 3D and export editable DXF, A3 PDF, PNG, CSV, or backup `.json` project files with zero restrictions.</p>
               </div>
             </li>
           </ol>
         </div>
 
         <div>
-          <div class="sec-num">04 / Technical FAQ</div>
-          <h2 class="sec-title" style="margin-bottom:24px;">Technical Questions</h2>
+          <div class="sec-num">03 / Notes</div>
+          <h2 class="sec-title" style="margin-bottom:24px;">Good to Know</h2>
           <div class="faq-stack">
             <details open>
-              <summary>Can you draft accurately from a hand-drawn survey photo?</summary>
-              <p>Yes. Provide at least one verified field measurement (such as entry door width or overall room span) and we calibrate the entire plan geometry with standard structural and partition wall thicknesses.</p>
+              <summary>Do I need an account or subscription to export DXF and PDF?</summary>
+              <p>No. Login and paywalls are disabled—every editing, 3D visualization, and CAD/PDF export feature is free and open to use.</p>
             </details>
             <details>
-              <summary>Are DWG layers and blocks unlocked for editing in AutoCAD?</summary>
-              <p>Yes. Files are saved in native AutoCAD 2018 DWG format with separated structural walls, partitions, openings, furniture, MEP symbols, and dimension styles—nothing is locked or exploded.</p>
+              <summary>Where are my floor plans saved?</summary>
+              <p>Projects auto-save in your browser's local storage. Use "More ⋯ → Export Project (.json)" anytime to save a portable backup file to your computer.</p>
             </details>
             <details>
-              <summary>Does the 3D spatial model require ongoing hosting subscriptions?</summary>
-              <p>No. It is compiled as a single self-contained `.html` file with zero external dependencies. Open it offline on any laptop or host it free on any static web server.</p>
-            </details>
-            <details>
-              <summary>Can I purchase a self-service Pro License for the web workspace?</summary>
-              <p>Yes. You can draw and explore 3D free inside the live workspace, and unlock unlimited self-service DXF and A3 PDF exports anytime with a one-time $19 USD Pro License key.</p>
+              <summary>Does it work on mobile devices?</summary>
+              <p>Mobile and tablet browsers can view 2D plans and 3D walkthroughs; for detailed wall drafting and scale tracing, a desktop browser with a mouse is recommended.</p>
             </details>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="commission">
-      <div class="wrap commission-grid">
-        <div>
-          <div class="sec-num">Start a Commission</div>
-          <h2 class="sec-title" style="margin-bottom:8px;">Send your drawing brief today</h2>
-          <p class="sec-desc">Attach your sketch or PDF via email or GitHub form. Confirmed turnaround and invoice link returned within 2 hours.</p>
-        </div>
-        <div class="commission-links">
-          <a href="mailto:topjgapadsup804@gmail.com?subject=%5BCAD%20Commission%5D%20Project%20Brief" class="btn btn-ink">Email: topjgapadsup804@gmail.com</a>
-          <a href="https://github.com/topjgapadsup804-pixel/ai-cad-studio/issues/new?template=order-quote.yml" target="_blank" rel="noopener" class="btn btn-paper">Upload Sketch via Form</a>
         </div>
       </div>
     </section>
@@ -545,12 +316,11 @@
 
   <footer>
     <div class="wrap foot-row">
-      <span>© 2026 DraftPro Studio · Architectural CAD &amp; 3D Spatial Modeling</span>
+      <span>DraftPro Studio · Open Architectural 2D/3D Floor Plan Workspace</span>
       <span>
         <a href="demo-en.html">English 3D Workspace</a> ·
-        <a href="demo.html">繁體 3D 圖紙</a> ·
-        <a href="index.html">繁體中文 (TWD)</a> ·
-        <a href="llms.txt">llms.txt</a>
+        <a href="demo.html">繁體 3D 設計器</a> ·
+        <a href="index.html">繁體中文</a>
       </span>
     </div>
   </footer>
@@ -565,83 +335,6 @@
         plateImg.alt = btn.dataset.alt;
       });
     });
-
-    const serviceEl = document.getElementById('serviceType');
-    const areaEl = document.getElementById('areaRange');
-    const areaLabel = document.getElementById('areaLabel');
-    const addons = Array.from(document.querySelectorAll('.addon'));
-    const slipLines = document.getElementById('slipLines');
-    const quoteTotal = document.getElementById('quoteTotal');
-    const quoteMeta = document.getElementById('quoteMeta');
-    const quoteSummary = document.getElementById('quoteSummary');
-    const copyBtn = document.getElementById('copyQuoteBtn');
-
-    function updateQuote() {
-      const base = Number(serviceEl.value);
-      const baseDays = Number(serviceEl.selectedOptions[0].dataset.days);
-      const svcName = serviceEl.selectedOptions[0].text.split(' (')[0];
-      const sqft = Number(areaEl.value);
-      const sqm = Math.round(sqft * 0.0929);
-      areaLabel.textContent = `${sqft.toLocaleString('en-US')} sq ft (~${sqm} m²)`;
-
-      const areaExtra = sqft > 1200 ? Math.ceil((sqft - 1200) / 400) * 45 : 0;
-      let addonSum = 0;
-      const selectedAddons = [];
-      let isRush = false;
-
-      const lines = [
-        `<div class="slip-line"><span>${svcName}</span><b>$${base}</b></div>`
-      ];
-      if (areaExtra > 0) {
-        lines.push(`<div class="slip-line"><span>Area bracket (${sqft.toLocaleString('en-US')} sq ft, above 1,200 sq ft)</span><b>+$${areaExtra}</b></div>`);
-      } else {
-        lines.push(`<div class="slip-line"><span>Floor area (${sqft.toLocaleString('en-US')} sq ft, standard bracket)</span><b>$0</b></div>`);
-      }
-
-      addons.forEach(cb => {
-        if (cb.checked) {
-          const val = Number(cb.value);
-          addonSum += val;
-          selectedAddons.push(cb.dataset.label);
-          if (cb.dataset.label.includes('24-Hour')) isRush = true;
-          lines.push(`<div class="slip-line"><span>${cb.dataset.label}</span><b>+$${val}</b></div>`);
-        }
-      });
-
-      const total = base + areaExtra + addonSum;
-      const days = isRush ? 1 : baseDays;
-
-      slipLines.innerHTML = lines.join('');
-      quoteTotal.textContent = `$${total.toLocaleString('en-US')} USD`;
-      quoteMeta.textContent = `Turnaround: ${days} business day${days > 1 ? 's' : ''}`;
-
-      const addonText = selectedAddons.length ? selectedAddons.join(', ') : 'None';
-      const summary = `Scope: ${svcName} | Area: ${sqft} sq ft (~${sqm} m²) | Supplemental: ${addonText} | Estimate: $${total} USD (${days} business day${days > 1 ? 's' : ''})`;
-      quoteSummary.textContent = summary;
-
-      const emailLink = document.getElementById('emailInquiryLink');
-      if (emailLink) {
-        const subject = encodeURIComponent(`[CAD Commission] ${svcName} (${sqft} sq ft)`);
-        const body = encodeURIComponent(`Hello DraftPro Studio,\n\nProject fee summary:\n${summary}\n\n(Attaching floor plan sketch / PDF below)`);
-        emailLink.href = `mailto:topjgapadsup804@gmail.com?subject=${subject}&body=${body}`;
-      }
-    }
-
-    serviceEl.addEventListener('change', updateQuote);
-    areaEl.addEventListener('input', updateQuote);
-    addons.forEach(cb => cb.addEventListener('change', updateQuote));
-
-    copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(quoteSummary.textContent);
-        copyBtn.textContent = 'Summary Copied';
-        setTimeout(() => { copyBtn.textContent = 'Copy Summary Text'; }, 2200);
-      } catch {
-        alert(quoteSummary.textContent);
-      }
-    });
-
-    updateQuote();
   </script>
 </body>
 </html>

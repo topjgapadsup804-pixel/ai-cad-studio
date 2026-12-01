@@ -3,40 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DraftPro Studio｜建築室內 AutoCAD 施工圖轉繪與 3D 空間模型事務所</title>
-  <meta name="description" content="將現場手繪測繪稿、建商格局圖與舊圖紙，於 48 至 72 小時內轉繪為標準分層 AutoCAD DWG、A3 施工圖冊與單一檔案 3D 空間模型。明碼實價，先審閱預覽再付尾款。" />
+  <title>DraftPro Studio｜免費線上 2D 建築平面圖與 3D 空間設計器</title>
+  <meta name="description" content="免註冊、免登入、免安裝的線上建築平面圖與 3D 空間設計器。內建真實承重與隔間牆厚、台灣坪數雙顯、文公尺（魯班尺）紅字檢核、水電管線透視與 DXF / A3 PDF 施工圖匯出。" />
   <link rel="canonical" href="https://topjgapadsup804-pixel.github.io/ai-cad-studio/" />
   <link rel="alternate" hreflang="zh-Hant" href="https://topjgapadsup804-pixel.github.io/ai-cad-studio/" />
   <link rel="alternate" hreflang="en" href="https://topjgapadsup804-pixel.github.io/ai-cad-studio/en.html" />
-  <meta property="og:title" content="DraftPro Studio｜建築室內 AutoCAD 施工圖與 3D 空間模型" />
-  <meta property="og:description" content="專責支援室內設計事務所、統包工程行與資產代銷團隊。交付標準分層 DWG、A3 PDF 與免安裝 3D 空間模型。" />
+  <meta property="og:title" content="DraftPro Studio｜免費線上 2D/3D 建築平面空間設計器" />
+  <meta property="og:description" content="打開瀏覽器即可免費繪製標準平面配置、水電管線與 3D 漫遊，內建台灣文公尺、台尺換算與免費 DXF/PDF 匯出。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://topjgapadsup804-pixel.github.io/ai-cad-studio/" />
   <meta property="og:image" content="https://topjgapadsup804-pixel.github.io/ai-cad-studio/assets/plan-tw.png" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "DraftPro Studio — AutoCAD 施工圖轉繪與 3D 空間模型服務",
-    "provider": {
-      "@type": "Organization",
-      "name": "DraftPro Studio",
-      "email": "topjgapadsup804@gmail.com",
-      "url": "https://topjgapadsup804-pixel.github.io/ai-cad-studio/"
-    },
-    "serviceType": "建築與室內設計 CAD 製圖外包及 3D 空間模型建置",
-    "areaServed": ["TW", "HK", "SG", "Worldwide"],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "製圖收費明細",
-      "itemListElement": [
-        { "@type": "Offer", "name": "單張施工圖轉繪", "price": "3500", "priceCurrency": "TWD" },
-        { "@type": "Offer", "name": "平面配置與 3D 空間互動模型", "price": "9800", "priceCurrency": "TWD" },
-        { "@type": "Offer", "name": "設計事務所按月外包協力", "price": "28000", "priceCurrency": "TWD" }
-      ]
-    }
-  }
-  </script>
   <style>
     :root {
       --paper: #F6F4EF;
@@ -65,17 +41,13 @@
     a { color: inherit; text-decoration: none; }
     .wrap { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
 
-    /* Header */
     header {
       position: sticky; top: 0; z-index: 40;
       background: rgba(246, 244, 239, 0.94);
       backdrop-filter: blur(6px);
       border-bottom: 1px solid var(--rule);
     }
-    .topbar {
-      display: flex; align-items: center; justify-content: space-between;
-      height: 60px;
-    }
+    .topbar { display: flex; align-items: center; justify-content: space-between; height: 60px; }
     .brand-lockup { display: flex; align-items: baseline; gap: 12px; }
     .brand-mark { font-weight: 700; font-size: 0.96rem; letter-spacing: 0.1em; color: var(--ink); }
     .brand-mark b { color: var(--terracotta); font-weight: 700; }
@@ -83,7 +55,7 @@
       font-family: var(--mono); font-size: 0.72rem; color: var(--muted);
       letter-spacing: 0.04em; border-left: 1px solid var(--rule-strong); padding-left: 12px;
     }
-    .nav { display: flex; align-items: center; gap: 24px; font-size: 0.88rem; color: var(--ink-2); }
+    .nav { display: flex; align-items: center; gap: 22px; font-size: 0.88rem; color: var(--ink-2); }
     .nav a:hover { color: var(--ink); }
     .lang-switch {
       font-family: var(--mono); font-size: 0.76rem; padding: 3px 8px;
@@ -91,12 +63,10 @@
     }
     .lang-switch:hover { border-color: var(--ink); background: var(--vellum); }
 
-    /* Buttons */
     .btn {
       display: inline-flex; align-items: center; justify-content: center;
       padding: 11px 20px; border-radius: 3px; font-weight: 600; font-size: 0.9rem;
       border: 1px solid var(--ink); cursor: pointer; transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
-      letter-spacing: 0.01em;
     }
     .btn-ink { background: var(--ink); color: var(--vellum); }
     .btn-ink:hover { background: #2E2D2A; border-color: #2E2D2A; }
@@ -104,11 +74,8 @@
     .btn-paper:hover { border-color: var(--ink); background: #fff; }
     .btn-sm { padding: 7px 14px; font-size: 0.82rem; }
 
-    /* Asymmetric Hero */
     .hero { padding: 64px 0 72px; border-bottom: 1px solid var(--rule); }
-    .hero-grid {
-      display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start;
-    }
+    .hero-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; }
     .spec-kicker {
       font-family: var(--mono); font-size: 0.75rem; color: var(--terracotta);
       letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px;
@@ -116,39 +83,23 @@
     }
     .spec-kicker::before { content: ""; width: 22px; height: 1px; background: var(--terracotta); }
     .hero h1 {
-      font-family: var(--serif);
-      font-weight: 700;
+      font-family: var(--serif); font-weight: 700;
       font-size: clamp(1.85rem, 3.2vw, 2.55rem);
-      line-height: 1.28;
-      letter-spacing: -0.01em;
-      margin-bottom: 20px;
-      color: var(--ink);
+      line-height: 1.28; letter-spacing: -0.01em; margin-bottom: 20px; color: var(--ink);
     }
-    .hero-lead {
-      font-size: 0.98rem; color: var(--ink-2); margin-bottom: 28px; line-height: 1.75;
-    }
+    .hero-lead { font-size: 0.98rem; color: var(--ink-2); margin-bottom: 28px; line-height: 1.75; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
     .spec-strip {
-      border-top: 1px solid var(--rule-strong);
-      padding-top: 20px;
+      border-top: 1px solid var(--rule-strong); padding-top: 20px;
       display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
     }
-    .spec-cell dt {
-      font-family: var(--mono); font-size: 0.78rem; font-weight: 700; color: var(--ink); margin-bottom: 3px;
-    }
+    .spec-cell dt { font-family: var(--mono); font-size: 0.78rem; font-weight: 700; color: var(--ink); margin-bottom: 3px; }
     .spec-cell dd { font-size: 0.8rem; color: var(--muted); line-height: 1.45; }
 
-    /* Architectural Drawing Sheet Frame */
-    .sheet-frame {
-      background: var(--vellum);
-      border: 1px solid var(--rule-strong);
-      border-radius: 3px;
-      overflow: hidden;
-    }
+    .sheet-frame { background: var(--vellum); border: 1px solid var(--rule-strong); border-radius: 3px; overflow: hidden; }
     .sheet-bar {
       display: flex; align-items: center; justify-content: space-between;
-      padding: 9px 14px; background: var(--paper-tint); border-bottom: 1px solid var(--rule);
-      font-size: 0.78rem;
+      padding: 9px 14px; background: var(--paper-tint); border-bottom: 1px solid var(--rule); font-size: 0.78rem;
     }
     .sheet-tabs { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: 2px; overflow: hidden; background: var(--vellum); }
     .sheet-tabs button {
@@ -156,125 +107,37 @@
       font-weight: 600; color: var(--ink-2); cursor: pointer; font-family: var(--sans);
     }
     .sheet-tabs button.active { background: var(--ink); color: var(--vellum); }
-    .sheet-open {
-      font-family: var(--mono); font-size: 0.74rem; color: var(--ink); font-weight: 600;
-      border-bottom: 1px solid var(--ink); padding-bottom: 1px;
-    }
+    .sheet-open { font-family: var(--mono); font-size: 0.74rem; color: var(--ink); font-weight: 600; border-bottom: 1px solid var(--ink); padding-bottom: 1px; }
     .sheet-open:hover { color: var(--terracotta); border-color: var(--terracotta); }
-    .sheet-canvas {
-      aspect-ratio: 16 / 10.5;
-      background: #F4F2EC;
-      display: flex; align-items: center; justify-content: center;
-      overflow: hidden;
-      position: relative;
-    }
-    .sheet-canvas img {
-      width: 100%; height: 100%; object-fit: contain; display: block;
-    }
+    .sheet-canvas { aspect-ratio: 16 / 10.5; background: #F4F2EC; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+    .sheet-canvas img { width: 100%; height: 100%; object-fit: contain; display: block; }
     .sheet-titleblock {
       display: grid; grid-template-columns: 1.4fr 1fr 1fr 0.8fr;
-      border-top: 1px solid var(--rule);
-      background: var(--vellum);
+      border-top: 1px solid var(--rule); background: var(--vellum);
       font-family: var(--mono); font-size: 0.7rem; color: var(--muted);
     }
-    .sheet-titleblock > div {
-      padding: 8px 12px; border-right: 1px solid var(--rule);
-    }
+    .sheet-titleblock > div { padding: 8px 12px; border-right: 1px solid var(--rule); }
     .sheet-titleblock > div:last-child { border-right: none; }
     .sheet-titleblock strong { display: block; color: var(--ink); font-size: 0.74rem; margin-top: 1px; }
 
-    /* Sections */
     section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
-    .sec-head {
-      display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: end;
-      margin-bottom: 40px;
-    }
-    .sec-num {
-      font-family: var(--mono); font-size: 0.76rem; color: var(--terracotta);
-      letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px;
-    }
-    .sec-title {
-      font-family: var(--serif); font-size: clamp(1.45rem, 2.5vw, 1.95rem);
-      line-height: 1.3; color: var(--ink);
-    }
+    .sec-head { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: end; margin-bottom: 40px; }
+    .sec-num { font-family: var(--mono); font-size: 0.76rem; color: var(--terracotta); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; }
+    .sec-title { font-family: var(--serif); font-size: clamp(1.45rem, 2.5vw, 1.95rem); line-height: 1.3; color: var(--ink); }
     .sec-desc { color: var(--ink-2); font-size: 0.94rem; }
 
-    /* Architectural Fee Ledger (Replaces AI 3-card layout) */
-    .ledger {
-      border-top: 2px solid var(--ink);
-      border-bottom: 1px solid var(--rule-strong);
+    .cap-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      border-top: 2px solid var(--ink); border-left: 1px solid var(--rule);
       background: var(--vellum);
     }
-    .ledger-hdr {
-      display: grid; grid-template-columns: 2.3fr 3.6fr 1.2fr 1.8fr;
-      padding: 11px 20px; background: var(--paper-tint); border-bottom: 1px solid var(--rule-strong);
-      font-family: var(--mono); font-size: 0.73rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em;
+    .cap-item {
+      padding: 28px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
     }
-    .ledger-row {
-      display: grid; grid-template-columns: 2.3fr 3.6fr 1.2fr 1.8fr;
-      padding: 26px 20px; border-bottom: 1px solid var(--rule); gap: 20px; align-items: start;
-    }
-    .ledger-row:last-child { border-bottom: none; }
-    .ledger-code { font-family: var(--mono); font-size: 0.74rem; color: var(--terracotta); margin-bottom: 4px; }
-    .ledger-name { font-size: 1.08rem; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
-    .ledger-fit { font-size: 0.84rem; color: var(--muted); }
-    .ledger-deliverables { list-style: none; font-size: 0.88rem; color: var(--ink-2); }
-    .ledger-deliverables li { padding: 3px 0; display: flex; gap: 8px; }
-    .ledger-deliverables li::before { content: "—"; color: var(--muted); }
-    .ledger-turnaround { font-family: var(--mono); font-size: 0.84rem; color: var(--ink-2); padding-top: 2px; }
-    .ledger-turnaround span { display: block; font-family: var(--sans); font-size: 0.78rem; color: var(--muted); margin-top: 3px; }
-    .ledger-fee { text-align: right; }
-    .ledger-price { font-family: var(--mono); font-size: 1.35rem; font-weight: 700; color: var(--ink); }
-    .ledger-unit { font-size: 0.8rem; color: var(--muted); display: block; margin-bottom: 12px; }
+    .cap-code { font-family: var(--mono); font-size: 0.74rem; color: var(--terracotta); margin-bottom: 6px; }
+    .cap-item h3 { font-size: 1.05rem; margin-bottom: 8px; }
+    .cap-item p { font-size: 0.88rem; color: var(--ink-2); line-height: 1.7; }
 
-    /* Fee Worksheet Estimator */
-    .worksheet {
-      display: grid; grid-template-columns: 6fr 6fr; gap: 36px; align-items: start;
-    }
-    .ws-controls {
-      background: var(--vellum); border: 1px solid var(--rule-strong); border-radius: 3px; padding: 28px;
-    }
-    .field { margin-bottom: 22px; }
-    .field:last-child { margin-bottom: 0; }
-    .field label {
-      display: flex; justify-content: space-between; font-weight: 600; font-size: 0.88rem;
-      margin-bottom: 8px; color: var(--ink);
-    }
-    select {
-      width: 100%; background: #fff; color: var(--ink); border: 1px solid var(--rule-strong);
-      border-radius: 2px; padding: 10px 12px; font-size: 0.9rem; font-family: var(--sans);
-    }
-    select:focus { outline: none; border-color: var(--ink); }
-    input[type="range"] { width: 100%; accent-color: var(--ink); }
-    .addon-list { display: grid; gap: 8px; }
-    .addon-item {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 9px 12px; border: 1px solid var(--rule); background: var(--paper);
-      border-radius: 2px; cursor: pointer; font-size: 0.87rem;
-    }
-    .addon-item:hover { border-color: var(--rule-strong); }
-    .addon-left { display: flex; align-items: center; gap: 9px; }
-    .addon-cost { font-family: var(--mono); font-size: 0.8rem; color: var(--ink-2); }
-
-    .ws-slip {
-      background: var(--vellum); border: 1px solid var(--ink); border-radius: 3px; padding: 28px;
-    }
-    .slip-hdr {
-      display: flex; justify-content: space-between; align-items: baseline;
-      padding-bottom: 12px; border-bottom: 1px solid var(--ink); margin-bottom: 16px;
-    }
-    .slip-hdr strong { font-family: var(--mono); font-size: 0.8rem; letter-spacing: 0.06em; }
-    .slip-hdr span { font-family: var(--mono); font-size: 0.74rem; color: var(--muted); }
-    .slip-lines { font-size: 0.86rem; border-bottom: 1px solid var(--rule-strong); padding-bottom: 14px; margin-bottom: 16px; }
-    .slip-line { display: flex; justify-content: space-between; padding: 5px 0; color: var(--ink-2); }
-    .slip-line b { font-family: var(--mono); font-weight: 600; color: var(--ink); }
-    .slip-total-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
-    .slip-total-row span { font-weight: 700; font-size: 0.92rem; }
-    .slip-total { font-family: var(--mono); font-size: 1.9rem; font-weight: 700; color: var(--ink); }
-    .slip-terms { font-size: 0.8rem; color: var(--muted); margin-bottom: 20px; }
-    .slip-actions { display: grid; gap: 8px; }
-
-    /* Process & FAQ 2-column */
     .split-2 { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; }
     .steps-list { list-style: none; border-top: 1px solid var(--rule-strong); }
     .steps-list li { padding: 18px 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 44px 1fr; gap: 8px; }
@@ -284,33 +147,17 @@
 
     .faq-stack { border-top: 1px solid var(--rule-strong); }
     details { border-bottom: 1px solid var(--rule); padding: 16px 0; }
-    summary {
-      font-weight: 600; font-size: 0.94rem; cursor: pointer; list-style: none;
-      display: flex; justify-content: space-between; align-items: center; gap: 16px;
-    }
+    summary { font-weight: 600; font-size: 0.94rem; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
     summary::-webkit-details-marker { display: none; }
     summary::after { content: "+"; font-family: var(--mono); font-size: 1rem; color: var(--muted); }
     details[open] summary::after { content: "−"; }
     details p { margin-top: 10px; font-size: 0.88rem; color: var(--ink-2); max-width: 62ch; }
 
-    /* Contact Footer Band */
-    .commission {
-      padding: 64px 0; background: var(--paper-tint); border-bottom: 1px solid var(--rule-strong);
-    }
-    .commission-grid { display: grid; grid-template-columns: 6fr 6fr; gap: 36px; align-items: center; }
-    .commission-links { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
-    footer {
-      padding: 28px 0; font-size: 0.8rem; color: var(--muted);
-      display: flex; justify-content: space-between; align-items: center;
-    }
+    footer { padding: 28px 0; font-size: 0.8rem; color: var(--muted); }
     .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; width: 100%; }
 
     @media (max-width: 920px) {
-      .hero-grid, .sec-head, .worksheet, .split-2, .commission-grid { grid-template-columns: 1fr; gap: 28px; }
-      .ledger-hdr { display: none; }
-      .ledger-row { grid-template-columns: 1fr; gap: 12px; }
-      .ledger-fee { text-align: left; }
-      .commission-links { justify-content: flex-start; }
+      .hero-grid, .sec-head, .cap-grid, .split-2 { grid-template-columns: 1fr; gap: 28px; }
       .brand-sub, .nav a:not(.lang-switch):not(.btn) { display: none; }
       .sheet-titleblock { grid-template-columns: 1fr 1fr; }
     }
@@ -321,15 +168,13 @@
     <div class="wrap topbar">
       <div class="brand-lockup">
         <a href="index.html" class="brand-mark">DRAFT<b>PRO</b></a>
-        <span class="brand-sub">ARCHITECTURAL CAD &amp; 3D STUDIO</span>
+        <span class="brand-sub">OPEN ARCHITECTURAL 2D/3D PLANNER</span>
       </div>
       <nav class="nav">
-        <a href="demo.html">3D 實機圖紙</a>
-        <a href="#schedule">收費明細</a>
-        <a href="#worksheet">費用試算</a>
-        <a href="#process">驗收流程</a>
-        <a href="en.html" class="lang-switch">EN / USD</a>
-        <a href="#contact" class="btn btn-ink btn-sm">委託製圖</a>
+        <a href="#features">核心功能</a>
+        <a href="#guide">使用方式</a>
+        <a href="en.html" class="lang-switch">EN</a>
+        <a href="demo.html" class="btn btn-ink btn-sm">開啟免費設計器</a>
       </nav>
     </div>
   </header>
@@ -338,27 +183,27 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="spec-kicker">DWG 2018 · A3 1:50 · WEBGL 2D/3D</div>
-          <h1>手繪測繪稿與舊圖紙，48 小時轉繪為標準施工圖與 3D 空間模型</h1>
+          <div class="spec-kicker">FREE · NO LOGIN · DWG/DXF &amp; 3D WEBGL</div>
+          <h1>免註冊、免安裝，直接在瀏覽器繪製標準建築平面圖與 3D 空間</h1>
           <p class="hero-lead">
-            支援室內設計事務所、統包工程行與房仲代銷團隊。依循建築牆厚、門窗開口與 A3 出圖字高規範整理分層 DWG，同步產出業主用手機瀏覽器即可自由漫遊、切換水電與天花圖層的單一檔案 3D 模型。
+            專為屋主、室內設計與工程現場打造的開放式平面規劃工具。點開即畫，支援底圖描繪與兩點比例尺校正、台灣坪數與文公尺（魯班尺）紅字檢核、水電管線透視，以及全功能免費匯出 DXF 與 A3 施工圖冊。
           </p>
           <div class="hero-actions">
-            <a href="demo.html" class="btn btn-ink">開啟 30.2 坪實機互動圖紙</a>
-            <a href="#worksheet" class="btn btn-paper">線上試算製圖費用</a>
+            <a href="demo.html" class="btn btn-ink">立即開啟 2D/3D 設計器</a>
+            <a href="demo-en.html" class="btn btn-paper">Open English Version</a>
           </div>
           <dl class="spec-strip">
             <div class="spec-cell">
-              <dt>240 / 120 mm</dt>
-              <dd>區分結構承重剪力牆與輕質隔間牆真實壁厚</dd>
+              <dt>免登入直接畫</dt>
+              <dd>可載入 30.2 坪標準範例，或一鍵新建空白圖紙開始繪製</dd>
             </div>
             <div class="spec-cell">
-              <dt>A3 標準圖層</dt>
-              <dd>分色分層、不鎖圖塊，AutoCAD 直接開啟編修</dd>
+              <dt>台灣文公尺・坪數</dt>
+              <dd>門公尺與丁蘭尺即時吉凶檢核、台尺換算與 m²／坪雙顯</dd>
             </div>
             <div class="spec-cell">
-              <dt>預覽後付尾款</dt>
-              <dd>線上核對尺寸與 3D 空間無誤後，再結清尾款取檔</dd>
+              <dt>全功能開放匯出</dt>
+              <dd>AutoCAD DXF、A3 PDF、工程預算 CSV、3D 渲染與全景皆免費</dd>
             </div>
           </dl>
         </div>
@@ -369,253 +214,103 @@
               <button type="button" class="active" data-plate="assets/plan-tw.png" data-alt="30.2 坪標準三房兩廳兩衛 2D 建築平面配置圖">2D 平面配置圖</button>
               <button type="button" data-plate="assets/maquette-3d.png" data-alt="30.2 坪標準三房兩廳兩衛 3D 剖視建築模型">3D 剖視模型</button>
             </div>
-            <a href="demo.html" class="sheet-open">開啟互動編輯器 ↗</a>
+            <a href="demo.html" class="sheet-open">進入實機畫布 ↗</a>
           </div>
           <div class="sheet-canvas">
             <img id="heroPlateImg" src="assets/plan-tw.png" alt="30.2 坪標準三房兩廳兩衛 2D 建築平面配置圖" />
           </div>
           <div class="sheet-titleblock">
-            <div>SHEET NO.<strong>A-101 / 住宅標準層配置</strong></div>
+            <div>SHEET NO.<strong>A-101 / 住宅標準層範例</strong></div>
             <div>NET AREA<strong>100.01 m² (30.2 坪)</strong></div>
-            <div>CLEARANCE QA<strong>0 CONFLICTS</strong></div>
+            <div>ACCESS<strong>100% FREE · NO LOGIN</strong></div>
             <div>SCALE / UNIT<strong>1:50 (MM)</strong></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="schedule">
+    <section id="features">
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <div class="sec-num">01 / Schedule of Services</div>
-            <h2 class="sec-title">製圖服務與標準收費明細</h2>
+            <div class="sec-num">01 / Capabilities</div>
+            <h2 class="sec-title">完整室內規劃與施工圖功能，全面免費開放</h2>
           </div>
-          <p class="sec-desc">依專案階段固定計價，不另收模糊工時費。每張出圖均經空間淨寬與水電點位干涉檢查。</p>
+          <p class="sec-desc">所有檔案皆於您的本機瀏覽器運算與儲存，無需建立帳號，也不限制空白專案與圖紙匯出次數。</p>
         </div>
 
-        <div class="ledger">
-          <div class="ledger-hdr">
-            <div>項目編號與名稱</div>
-            <div>交付圖資與作業規範</div>
-            <div>授權／交期</div>
-            <div style="text-align:right;">固定收費</div>
+        <div class="cap-grid">
+          <div class="cap-item">
+            <div class="cap-code">01 / CAD GEOMETRY &amp; UNDERLAY</div>
+            <h3>真實牆厚繪製與底圖比例尺描圖</h3>
+            <p>區分結構承重牆（240/200mm）與輕質隔間牆（120mm），支援匯入格局圖照片進行兩點比例尺校正，對齊原圖精準描繪門窗與尺寸。</p>
           </div>
-
-          <div class="ledger-row" style="background:#FAF7F0;">
-            <div>
-              <div class="ledger-code">SELF-SERVE PRO</div>
-              <div class="ledger-name">線上自繪設計器（終身買斷授權）</div>
-              <div class="ledger-fit">適合想自行描繪底圖、測試格局與裝修預算之屋主與設計師（基礎繪圖與空白畫布免登入免費開放）</div>
-            </div>
-            <ul class="ledger-deliverables">
-              <li>免註冊即可新建空白圖紙、匯入底圖兩點比例尺校正、檢視台灣坪數雙顯與文公尺（魯班尺）紅字吉凶</li>
-              <li>解鎖可編輯 AutoCAD DXF（標準／裝修四道尺寸／水電圖）與整套無浮水印 A3 施工圖冊 PDF</li>
-              <li>解鎖 2026 台灣真實裝修行情工程估價單 CSV 匯出、光線追蹤寫實渲染（Path Tracing）與 720° 全景圖</li>
-            </ul>
-            <div class="ledger-turnaround">即時自動開通<span>一次付清・終身免月費</span></div>
-            <div class="ledger-fee">
-              <span class="ledger-price">NT$ 590</span>
-              <span class="ledger-unit">終身買斷（無月租訂閱）</span>
-              <a href="demo.html" class="btn btn-ink btn-sm">開啟設計器試用</a>
-            </div>
+          <div class="cap-item">
+            <div class="cap-code">02 / TAIWAN LU BAN RULER &amp; PING</div>
+            <h3>台灣文公尺（魯班尺）、台尺與坪數雙顯</h3>
+            <p>內建陽宅門公尺（42.96cm）與丁蘭尺（38.88cm），選取畫布門窗或櫃體即顯示紅黑字吉凶，並可一鍵將門窗寬度調整為鄰近紅字吉數。</p>
           </div>
-
-          <div class="ledger-row">
-            <div>
-              <div class="ledger-code">ITEM 01</div>
-              <div class="ledger-name">單張施工圖轉繪</div>
-              <div class="ledger-fit">適用現場丈量手稿數位化、舊圖重整、單層平面或樓梯詳圖</div>
-            </div>
-            <ul class="ledger-deliverables">
-              <li>手繪草圖、PDF 或掃描底圖按比例轉繪 AutoCAD 2018 DWG</li>
-              <li>統一牆線、門窗編號、家具圖塊與 A3 標準標註字高</li>
-              <li>交付可編輯 DWG 原始檔 ＋ A3 排版 PDF 出圖檔</li>
-            </ul>
-            <div class="ledger-turnaround">48 小時<span>含 2 次細部修正</span></div>
-            <div class="ledger-fee">
-              <span class="ledger-price">NT$ 3,500</span>
-              <span class="ledger-unit">每張起</span>
-              <a href="#contact" class="btn btn-paper btn-sm">委託此項</a>
-            </div>
+          <div class="cap-item">
+            <div class="cap-code">03 / 3D WALKTHROUGH &amp; MEP X-RAY</div>
+            <h3>即時 3D 漫遊、水電管線透視與寫實渲染</h3>
+            <p>2D 平面與 3D 模型即時同步，支援鳥瞰、第一人稱漫遊、強弱電與給排水管線 3D 透視、日照模擬、光線追蹤渲染與 720° 全景圖。</p>
           </div>
-
-          <div class="ledger-row">
-            <div>
-              <div class="ledger-code">ITEM 02</div>
-              <div class="ledger-name">平面配置 ＋ 3D 空間互動模型</div>
-              <div class="ledger-fit">適用設計提案簡報、老屋翻修討論、預售客變與物件展示</div>
-            </div>
-            <ul class="ledger-deliverables">
-              <li>完整 2D 平面配置與三道尺寸標註 DWG / DXF 圖檔</li>
-              <li>獨立單檔 3D 互動網頁（支援鳥瞰、第一人稱漫遊、日照模擬）</li>
-              <li>內建平面布置、水電點位、天花吊頂、地坪鋪貼與拆改圖層切換</li>
-              <li>附工程數量估算明細表（CSV）與 A3 施工參考圖冊 PDF</li>
-            </ul>
-            <div class="ledger-turnaround">72 小時<span>含 3 次配置調整</span></div>
-            <div class="ledger-fee">
-              <span class="ledger-price">NT$ 9,800</span>
-              <span class="ledger-unit">每戶（35 坪內）</span>
-              <a href="#contact" class="btn btn-ink btn-sm">委託此項</a>
-            </div>
-          </div>
-
-          <div class="ledger-row">
-            <div>
-              <div class="ledger-code">ITEM 03</div>
-              <div class="ledger-name">設計事務所按月外包協力</div>
-              <div class="ledger-fit">適用案量穩定、需固定製圖產能但不想增聘全職繪圖員之工作室</div>
-            </div>
-            <ul class="ledger-deliverables">
-              <li>每月最高 10 張標準平立剖施工圖或系統櫃大樣詳圖額度</li>
-              <li>每月含 2 戶完整 2D＋3D 空間互動提案模型建置</li>
-              <li>完全對齊貴司專屬圖框（Title Block）、筆寬表（CTB）與圖層命名</li>
-            </ul>
-            <div class="ledger-turnaround">24 小時優先排程<span>固定協力窗口</span></div>
-            <div class="ledger-fee">
-              <span class="ledger-price">NT$ 28,000</span>
-              <span class="ledger-unit">每月固定費用</span>
-              <a href="#contact" class="btn btn-paper btn-sm">洽談包月</a>
-            </div>
+          <div class="cap-item">
+            <div class="cap-code">04 / OPEN EXPORTS &amp; COST TAKEOFF</div>
+            <h3>免費匯出 AutoCAD DXF、A3 PDF 與預算明細</h3>
+            <p>支援輸出標準三道／四道尺寸與水電點位 DXF、整套 A3 施工圖冊 PDF，以及內建台灣裝修參考單價的工程數量表（CSV）。</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="worksheet">
-      <div class="wrap">
-        <div class="sec-head">
-          <div>
-            <div class="sec-num">02 / Fee Worksheet</div>
-            <h2 class="sec-title">線上圖面費用試算單</h2>
-          </div>
-          <p class="sec-desc">選擇製圖範圍與室內坪數，右側即時列出費用明細；複製摘要並附上現場草圖即可排入製圖檔期。</p>
-        </div>
-
-        <div class="worksheet">
-          <div class="ws-controls">
-            <div class="field">
-              <label for="serviceType"><span>1. 主要委託項目</span></label>
-              <select id="serviceType">
-                <option value="3500" data-days="2">單張 AutoCAD 平面或詳圖轉繪（NT$ 3,500）</option>
-                <option value="9800" data-days="3" selected>2D 平面配置 ＋ 3D 空間互動模型（NT$ 9,800）</option>
-                <option value="16000" data-days="5">全套室內施工圖：平配／拆改／天花／水電／立面（NT$ 16,000）</option>
-              </select>
-            </div>
-
-            <div class="field">
-              <label for="areaRange">
-                <span>2. 室內實際坪數</span>
-                <strong id="areaLabel" style="font-family:var(--mono);">30 坪（約 99 m²）</strong>
-              </label>
-              <input id="areaRange" type="range" min="10" max="100" step="5" value="30" />
-            </div>
-
-            <div class="field">
-              <label><span>3. 附加圖面與急件選項</span></label>
-              <div class="addon-list">
-                <label class="addon-item">
-                  <span class="addon-left"><input type="checkbox" class="addon" value="2500" data-label="全室強弱電與給排水管線配置圖" /> 全室強弱電與給排水管線圖</span>
-                  <span class="addon-cost">+NT$ 2,500</span>
-                </label>
-                <label class="addon-item">
-                  <span class="addon-left"><input type="checkbox" class="addon" value="2000" data-label="樓梯剖面或系統櫃大樣詳圖" /> 樓梯剖面／系統櫃大樣詳圖</span>
-                  <span class="addon-cost">+NT$ 2,000</span>
-                </label>
-                <label class="addon-item">
-                  <span class="addon-left"><input type="checkbox" class="addon" value="3000" data-label="24 小時急件優先出圖" /> 24 小時急件優先排程</span>
-                  <span class="addon-cost">+NT$ 3,000</span>
-                </label>
-              </div>
-            </div>
-          </div>
-
-          <div class="ws-slip">
-            <div class="slip-hdr">
-              <strong>ESTIMATE SUMMARY / 估價明細單</strong>
-              <span id="quoteMeta">預計交期：3 個工作天</span>
-            </div>
-            <div class="slip-lines" id="slipLines"></div>
-            <div class="slip-total-row">
-              <span>預估總計（未稅）</span>
-              <div class="slip-total" id="quoteTotal">NT$ 9,800</div>
-            </div>
-            <div class="slip-terms">付款條件：50% 訂金排程開工；線上核對截圖與 3D 預覽無誤後，結清 50% 尾款交付完整 DWG / HTML 原始檔。</div>
-            <div id="quoteSummary" hidden></div>
-            <div class="slip-actions">
-              <a id="emailInquiryLink" href="mailto:topjgapadsup804@gmail.com" class="btn btn-ink">帶入明細寄送 Email 詢價</a>
-              <button type="button" class="btn btn-paper" id="copyQuoteBtn">複製估價文字摘要</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="process">
+    <section id="guide" style="border-bottom:none;">
       <div class="wrap split-2">
         <div>
-          <div class="sec-num">03 / Workflow &amp; Verification</div>
-          <h2 class="sec-title" style="margin-bottom:24px;">三階段驗收流程</h2>
+          <div class="sec-num">02 / Quick Start</div>
+          <h2 class="sec-title" style="margin-bottom:24px;">三步驟開始規劃空間</h2>
           <ol class="steps-list">
             <li>
               <span class="step-no">01</span>
               <div>
-                <h3>傳送底圖與基準尺寸</h3>
-                <p>提供現場手繪丈量稿、建商格局圖或舊版 PDF，標註至少一處基準尺寸（如大門寬度或單面總長），2 小時內回覆確認交期。</p>
+                <h3>開啟設計器或新建空白圖紙</h3>
+                <p>點開即可直接試玩 30.2 坪標準三房兩廳範例，或點擊頂部「+ 新建空白圖紙」與「匯入底圖描圖」畫自己的家。</p>
               </div>
             </li>
             <li>
               <span class="step-no">02</span>
               <div>
-                <h3>線上互動預覽與圖說校對</h3>
-                <p>初稿完成後提供線上 2D/3D 預覽連結與尺寸檢核表，核對牆厚、門窗開向與動線淨寬；尺寸漏標或與底圖不符無條件修正。</p>
+                <h3>配置隔間、門窗、家具與水電點位</h3>
+                <p>拖曳配置家具與系統櫃，透過「文公尺・台尺」檢核門窗尺寸，並切換平面、水電、天花與鋪裝圖層檢查動線。</p>
               </div>
             </li>
             <li>
               <span class="step-no">03</span>
               <div>
-                <h3>結清尾款並交付全套原始檔</h3>
-                <p>驗收確認後交付未加密 AutoCAD 2018 DWG、A3 PDF 圖冊與獨立單檔 3D 網頁模型。</p>
+                <h3>3D 漫遊檢視與免費匯出圖紙</h3>
+                <p>切換 3D 視角確認空間比例與採光，完成後可直接下載 DXF、A3 PDF、PNG 或 JSON 檔案留存於本機。</p>
               </div>
             </li>
           </ol>
         </div>
 
         <div>
-          <div class="sec-num">04 / Technical FAQ</div>
-          <h2 class="sec-title" style="margin-bottom:24px;">常見技術問題</h2>
+          <div class="sec-num">03 / Notes</div>
+          <h2 class="sec-title" style="margin-bottom:24px;">使用說明</h2>
           <div class="faq-stack">
             <details open>
-              <summary>只有手機翻拍的手繪丈量草圖或建商DM，能準確還原比例嗎？</summary>
-              <p>可以。只要提供至少一組現場實測基準尺寸（例如玄關門寬 110cm 或客廳面寬 420cm），我們會以底圖比例校正搭配標準牆厚（外牆 240/200mm、隔間 120mm）精確重建軸線。</p>
+              <summary>需要註冊帳號或付費才能匯出 DXF 與 PDF 嗎？</summary>
+              <p>目前全面免費開放，無需註冊或登入，所有 2D/3D 編輯、文公尺檢核、DXF、A3 PDF、預算 CSV 與渲染匯出皆可直接使用。</p>
             </details>
             <details>
-              <summary>交付的 DWG 圖檔可以在我們事務所自己的 AutoCAD 編輯嗎？</summary>
-              <p>完全可以。預設交付 AutoCAD 2018 相容格式（亦可指定更早版本），結構牆、輕隔間、門窗、活動家具、水電與標註獨立分層，不加密、不鎖圖塊。</p>
+              <summary>我畫好的檔案會儲存在哪裡？</summary>
+              <p>設計器會自動暫存於您的瀏覽器本機空間，建議完成後透過右上角「更多 ⋯ → 導出方案文件 (.json)」備份檔案到電腦，隨時可重新匯入編輯。</p>
             </details>
             <details>
-              <summary>3D 空間互動網頁需要另外租主機或安裝軟體嗎？</summary>
-              <p>不需要。交付物為單一獨立 `.html` 檔案，零外部伺服器依賴，電腦雙擊即可離線開啟，亦可免費放置於任何靜態空間傳送網址給業主審閱。</p>
-            </details>
-            <details>
-              <summary>也可以購買設計器本身的 Pro 匯出授權自己畫圖嗎？</summary>
-              <p>可以。您可直接開啟上方「3D 實機圖紙」免費繪製與瀏覽 3D；若需自行匯出 DXF 與整套 A3 施工圖 PDF，可於設計器內直接申購 Pro 永久授權金鑰（NT$ 590）。</p>
+              <summary>手機或平板可以操作嗎？</summary>
+              <p>手機與平板可直接瀏覽 2D 配置與 3D 漫遊；若要進行精細畫牆、標註與底圖校正，建議使用電腦瀏覽器搭配滑鼠操作。</p>
             </details>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="commission">
-      <div class="wrap commission-grid">
-        <div>
-          <div class="sec-num">Start a Commission</div>
-          <h2 class="sec-title" style="margin-bottom:8px;">傳送底圖，今日排入製圖檔期</h2>
-          <p class="sec-desc">來信請附上草圖或格局圖檔案，將於 2 小時內回覆正式報價單與預計交件時間。</p>
-        </div>
-        <div class="commission-links">
-          <a href="mailto:topjgapadsup804@gmail.com?subject=%5BCAD%E8%A3%BD%E5%9C%96%E5%A7%94%E8%A8%97%5D%20%E5%9C%96%E9%9D%A2%E8%A9%A2%E5%83%B9" class="btn btn-ink">Email 傳圖：topjgapadsup804@gmail.com</a>
-          <a id="directInquiryLink" href="https://github.com/topjgapadsup804-pixel/ai-cad-studio/issues/new?template=order-quote.yml" target="_blank" rel="noopener" class="btn btn-paper">線上表單上傳草圖</a>
         </div>
       </div>
     </section>
@@ -623,18 +318,16 @@
 
   <footer>
     <div class="wrap foot-row">
-      <span>© 2026 DraftPro Studio · Architectural CAD &amp; 3D Spatial Modeling</span>
+      <span>DraftPro Studio · Open Architectural 2D/3D Floor Plan Workspace</span>
       <span>
-        <a href="demo.html">繁體 3D 實機圖紙</a> ·
-        <a href="demo-en.html">English 3D Demo</a> ·
-        <a href="en.html">English (USD)</a> ·
-        <a href="llms.txt">llms.txt</a>
+        <a href="demo.html">繁體 3D 設計器</a> ·
+        <a href="demo-en.html">English 3D Workspace</a> ·
+        <a href="en.html">English</a>
       </span>
     </div>
   </footer>
 
   <script>
-    // Drawing plate switcher
     const plateImg = document.getElementById('heroPlateImg');
     document.querySelectorAll('[data-plate]').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -644,84 +337,6 @@
         plateImg.alt = btn.dataset.alt;
       });
     });
-
-    // Fee Worksheet calculator
-    const serviceEl = document.getElementById('serviceType');
-    const areaEl = document.getElementById('areaRange');
-    const areaLabel = document.getElementById('areaLabel');
-    const addons = Array.from(document.querySelectorAll('.addon'));
-    const slipLines = document.getElementById('slipLines');
-    const quoteTotal = document.getElementById('quoteTotal');
-    const quoteMeta = document.getElementById('quoteMeta');
-    const quoteSummary = document.getElementById('quoteSummary');
-    const copyBtn = document.getElementById('copyQuoteBtn');
-
-    function updateQuote() {
-      const base = Number(serviceEl.value);
-      const baseDays = Number(serviceEl.selectedOptions[0].dataset.days);
-      const svcName = serviceEl.selectedOptions[0].text.split('（')[0];
-      const area = Number(areaEl.value);
-      const sqm = Math.round(area * 3.3058);
-      areaLabel.textContent = `${area} 坪（約 ${sqm} m²）`;
-
-      const areaExtra = area > 35 ? Math.ceil((area - 35) / 10) * 1500 : 0;
-      let addonSum = 0;
-      const selectedAddons = [];
-      let isRush = false;
-
-      const lines = [
-        `<div class="slip-line"><span>${svcName}</span><b>NT$ ${base.toLocaleString('zh-TW')}</b></div>`
-      ];
-      if (areaExtra > 0) {
-        lines.push(`<div class="slip-line"><span>超坪級距調整（${area} 坪，超過 35 坪部分）</span><b>+NT$ ${areaExtra.toLocaleString('zh-TW')}</b></div>`);
-      } else {
-        lines.push(`<div class="slip-line"><span>空間面積（${area} 坪，35 坪標準範圍內）</span><b>NT$ 0</b></div>`);
-      }
-
-      addons.forEach(cb => {
-        if (cb.checked) {
-          const val = Number(cb.value);
-          addonSum += val;
-          selectedAddons.push(cb.dataset.label);
-          if (cb.dataset.label.includes('24 小時')) isRush = true;
-          lines.push(`<div class="slip-line"><span>${cb.dataset.label}</span><b>+NT$ ${val.toLocaleString('zh-TW')}</b></div>`);
-        }
-      });
-
-      const total = base + areaExtra + addonSum;
-      const days = isRush ? 1 : baseDays;
-
-      slipLines.innerHTML = lines.join('');
-      quoteTotal.textContent = `NT$ ${total.toLocaleString('zh-TW')}`;
-      quoteMeta.textContent = `預計交期：${days} 個工作天`;
-
-      const addonText = selectedAddons.length ? selectedAddons.join('、') : '無';
-      const summary = `委託項目：${svcName}｜面積：${area} 坪（約 ${sqm} m²）｜附加項目：${addonText}｜預估總計：NT$ ${total.toLocaleString('zh-TW')}（預計 ${days} 個工作天）`;
-      quoteSummary.textContent = summary;
-
-      const emailLink = document.getElementById('emailInquiryLink');
-      if (emailLink) {
-        const subject = encodeURIComponent(`[CAD製圖委託] ${svcName}（${area}坪）`);
-        const body = encodeURIComponent(`您好，以下為線上試算之製圖需求明細：\n\n${summary}\n\n（請於信件夾帶現場丈量手稿、PDF 或格局底圖）`);
-        emailLink.href = `mailto:topjgapadsup804@gmail.com?subject=${subject}&body=${body}`;
-      }
-    }
-
-    serviceEl.addEventListener('change', updateQuote);
-    areaEl.addEventListener('input', updateQuote);
-    addons.forEach(cb => cb.addEventListener('change', updateQuote));
-
-    copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(quoteSummary.textContent);
-        copyBtn.textContent = '已複製估價明細';
-        setTimeout(() => { copyBtn.textContent = '複製估價文字摘要'; }, 2200);
-      } catch {
-        alert(quoteSummary.textContent);
-      }
-    });
-
-    updateQuote();
   </script>
 </body>
 </html>
