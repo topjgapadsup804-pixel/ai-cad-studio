@@ -160,6 +160,11 @@
     .sample-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; align-items: start; }
     .sample-grid img { width: 100%; display: block; background: #fff; }
     @media (max-width: 920px) { .sample-grid { grid-template-columns: 1fr; } }
+    .case-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .case-card { display: block; }
+    .case-card img { width: 100%; display: block; background: #fff; }
+    .case-card span { display: block; padding: 8px 12px; font-size: 0.82rem; color: var(--ink-2); border-top: 1px solid var(--rule); }
+    @media (max-width: 920px) { .case-grid { grid-template-columns: 1fr; } }
 
     footer { padding: 28px 0; font-size: 0.8rem; color: var(--muted); }
     .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; width: 100%; }
@@ -384,6 +389,28 @@
           <div class="hero-actions" style="margin-top:16px;">
             <a href="assets/DraftPro-A101-sample.pdf" class="btn btn-paper" target="_blank" rel="noopener">Download Plan PDF</a>
             <a href="assets/DraftPro-A201-sample.pdf" class="btn btn-paper" target="_blank" rel="noopener">Download Elevations PDF</a>
+          </div>
+
+          <div class="sec-num" style="margin-top:48px;">Drafting Samples</div>
+          <h3 class="sample-title">Complex layouts too: a large flat, a five-bedroom unit, a three-storey villa</h3>
+          <p class="sec-desc" style="margin-bottom:20px;">Illustrative drafting samples redrawn from reference layouts, not actual client projects. They show stepped and L-shaped outlines dimensioned edge by edge, double and sliding doors, U stairs (up / down), voids, balconies and a courtyard. Click a sheet to open the PDF.</p>
+          <div class="case-grid">
+            <a href="assets/cases/case-flat-4br-plan.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
+              <img src="assets/cases/case-flat-4br-plan.png" alt="Large flat, four bedrooms, floor plan sample" loading="lazy" />
+              <span>Large flat, 4 bedrooms + maid's room, 17 spaces, 1:100</span>
+            </a>
+            <a href="assets/cases/case-5br-plan.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
+              <img src="assets/cases/case-5br-plan.png" alt="Five-bedroom unit floor plan sample" loading="lazy" />
+              <span>Five bedrooms, three baths, stepped outline, 1:100</span>
+            </a>
+            <a href="assets/cases/case-villa-2f-plan.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
+              <img src="assets/cases/case-villa-2f-plan.png" alt="Villa second floor plan sample with stair and void" loading="lazy" />
+              <span>Villa, second floor: stair, void, terrace, 1:100</span>
+            </a>
+            <a href="assets/cases/case-villa-elev.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
+              <img src="assets/cases/case-villa-elev.png" alt="Villa elevations sample" loading="lazy" />
+              <span>Villa, ground floor elevations with set-back faces, 1:150</span>
+            </a>
           </div>
         </div>
       </div>
