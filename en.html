@@ -156,6 +156,10 @@
     .price-eta { margin-top: 12px; font-family: var(--mono); font-size: 0.78rem !important; color: var(--pine) !important; font-weight: 700; }
     .cap-cta { background: var(--paper-tint); }
     .price-note { margin-top: 18px; font-size: 0.8rem; color: var(--muted); }
+    .sample-title { font-family: var(--serif); font-size: 1.2rem; margin-bottom: 8px; }
+    .sample-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; align-items: start; }
+    .sample-grid img { width: 100%; display: block; background: #fff; }
+    @media (max-width: 920px) { .sample-grid { grid-template-columns: 1fr; } }
 
     footer { padding: 28px 0; font-size: 0.8rem; color: var(--muted); }
     .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; width: 100%; }
@@ -360,6 +364,23 @@
           </div>
         </div>
         <p class="price-note">Drafting service only: drawings for structural safety or permit submission must be reviewed and stamped by a licensed architect or engineer.</p>
+
+        <div class="sample-block">
+          <div class="sec-num" style="margin-top:48px;">Sample Deliverable</div>
+          <h3 class="sample-title">A-101 Floor Plan (A3, 1:50) — an actual AutoCAD sheet as delivered</h3>
+          <p class="sec-desc" style="margin-bottom:20px;">Standard layers, wall material hatching, door swings, three-tier dimension chains on every side, measured net room areas and an A3 title block. Delivered as an editable DWG plus this PDF.</p>
+          <div class="sample-grid">
+            <a href="assets/DraftPro-A101-sample.pdf" target="_blank" rel="noopener" class="sheet-frame sample-main">
+              <img src="assets/sheet-a101.png" alt="A-101 floor plan, A3 plot sample" loading="lazy" />
+            </a>
+            <div class="sheet-frame sample-detail">
+              <img src="assets/sheet-a101-detail.png" alt="Close-up: wall hatching, door swings, dimensions and room areas" loading="lazy" />
+            </div>
+          </div>
+          <div class="hero-actions" style="margin-top:16px;">
+            <a href="assets/DraftPro-A101-sample.pdf" class="btn btn-paper" target="_blank" rel="noopener">Download Sample PDF</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
