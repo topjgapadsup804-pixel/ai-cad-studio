@@ -151,6 +151,12 @@
     details[open] summary::after { content: "−"; }
     details p { margin-top: 10px; font-size: 0.88rem; color: var(--ink-2); max-width: 62ch; }
 
+    .price-grid h3 { font-family: var(--serif); font-size: 1.45rem; margin-bottom: 10px; }
+    .price-grid h3 small { font-family: var(--sans); font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+    .price-eta { margin-top: 12px; font-family: var(--mono); font-size: 0.78rem !important; color: var(--pine) !important; font-weight: 700; }
+    .cap-cta { background: var(--paper-tint); }
+    .price-note { margin-top: 18px; font-size: 0.8rem; color: var(--muted); }
+
     footer { padding: 28px 0; font-size: 0.8rem; color: var(--muted); }
     .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; width: 100%; }
 
@@ -171,6 +177,7 @@
       <nav class="nav">
         <a href="#features">Capabilities</a>
         <a href="#guide">How It Works</a>
+        <a href="#service">Drafting Service</a>
         <a href="index.html" class="lang-switch">繁體中文</a>
         <a href="demo-en.html" class="btn btn-ink btn-sm">Launch Free Workspace</a>
       </nav>
@@ -188,7 +195,7 @@
           </p>
           <div class="hero-actions">
             <a href="demo-en.html" class="btn btn-ink">Launch 2D/3D Workspace</a>
-            <a href="demo.html" class="btn btn-paper">開啟繁體中文版</a>
+            <a href="#service" class="btn btn-paper">Hire Us to Draft It</a>
           </div>
           <dl class="spec-strip">
             <div class="spec-cell">
@@ -310,6 +317,49 @@
             </details>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="service" style="border-top:1px solid var(--rule);">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-num">04 / Drafting Service</div>
+            <h2 class="sec-title">No time to draw it yourself? Hire us to draft it.</h2>
+          </div>
+          <p class="sec-desc">Send a hand sketch, developer brochure plan, old scan or PDF. We redraw it as an editable AutoCAD DWG with standard layers, plot-ready text heights and dimension styles. Review the preview first, pay the balance after you approve it.</p>
+        </div>
+
+        <div class="cap-grid price-grid">
+          <div class="cap-item">
+            <div class="cap-code">PLAN A / SINGLE SHEET</div>
+            <h3>$120 <small>USD from / sheet</small></h3>
+            <p>Redraws, as-built cleanup, stair details. Editable DWG + A3 plot-ready PDF, 2 revisions included.</p>
+            <p class="price-eta">48-hour delivery</p>
+          </div>
+          <div class="cap-item">
+            <div class="cap-code">PLAN B / 3D PRESENTATION PACK</div>
+            <h3>$300 <small>USD / unit</small></h3>
+            <p>Full layout DWG + a private interactive 3D web walkthrough (phone friendly, toggle furniture and MEP layers) + a one-page cost estimate.</p>
+            <p class="price-eta">72-hour delivery</p>
+          </div>
+          <div class="cap-item">
+            <div class="cap-code">PLAN C / STUDIO RETAINER</div>
+            <h3>$890 <small>USD / month</small></h3>
+            <p>10 drawing sheets + 2 interactive 3D presentations per month, drawn to your own title block and layer standard, priority queue.</p>
+            <p class="price-eta">24-hour priority response</p>
+          </div>
+          <div class="cap-item cap-cta">
+            <div class="cap-code">HOW TO ORDER</div>
+            <h3>Send your plan for a free quote</h3>
+            <p>Attach a sketch or photo, the floor area and the sheets you need. You get a fixed price and delivery date within 2 hours. 50% deposit on the first order.</p>
+            <div class="hero-actions" style="margin:16px 0 0;">
+              <a href="mailto:topjgapadsup804@gmail.com?subject=Drafting%20quote%20(DraftPro)" class="btn btn-ink">Email Your Plan</a>
+              <a href="https://github.com/topjgapadsup804-pixel/ai-cad-studio/issues/new?template=order-quote.yml" class="btn btn-paper" target="_blank" rel="noopener">Online Quote Form</a>
+            </div>
+          </div>
+        </div>
+        <p class="price-note">Drafting service only: drawings for structural safety or permit submission must be reviewed and stamped by a licensed architect or engineer.</p>
       </div>
     </section>
   </main>

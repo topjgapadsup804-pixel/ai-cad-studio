@@ -153,6 +153,12 @@
     details[open] summary::after { content: "−"; }
     details p { margin-top: 10px; font-size: 0.88rem; color: var(--ink-2); max-width: 62ch; }
 
+    .price-grid h3 { font-family: var(--serif); font-size: 1.45rem; margin-bottom: 10px; }
+    .price-grid h3 small { font-family: var(--sans); font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+    .price-eta { margin-top: 12px; font-family: var(--mono); font-size: 0.78rem !important; color: var(--pine) !important; font-weight: 700; }
+    .cap-cta { background: var(--paper-tint); }
+    .price-note { margin-top: 18px; font-size: 0.8rem; color: var(--muted); }
+
     footer { padding: 28px 0; font-size: 0.8rem; color: var(--muted); }
     .foot-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; width: 100%; }
 
@@ -173,6 +179,7 @@
       <nav class="nav">
         <a href="#features">核心功能</a>
         <a href="#guide">使用方式</a>
+        <a href="#service">代客製圖</a>
         <a href="en.html" class="lang-switch">EN</a>
         <a href="demo.html" class="btn btn-ink btn-sm">開啟免費設計器</a>
       </nav>
@@ -190,7 +197,7 @@
           </p>
           <div class="hero-actions">
             <a href="demo.html" class="btn btn-ink">立即開啟 2D/3D 設計器</a>
-            <a href="demo-en.html" class="btn btn-paper">Open English Version</a>
+            <a href="#service" class="btn btn-paper">委託代客製圖</a>
           </div>
           <dl class="spec-strip">
             <div class="spec-cell">
@@ -312,6 +319,49 @@
             </details>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section id="service" style="border-top:1px solid var(--rule);">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <div class="sec-num">04 / Drafting Service</div>
+            <h2 class="sec-title">沒時間自己畫？交給我們代客製圖</h2>
+          </div>
+          <p class="sec-desc">傳來手繪草圖、建商格局圖、舊圖掃描或 PDF，我們依建築製圖規範（標準圖層、A3 出圖字高、標註樣式）繪製成可編修的 AutoCAD DWG。先看預覽確認無誤，再結清尾款。</p>
+        </div>
+
+        <div class="cap-grid price-grid">
+          <div class="cap-item">
+            <div class="cap-code">PLAN A / 單圖快出</div>
+            <h3>NT$ 3,500 <small>起 / 張</small></h3>
+            <p>舊圖翻新、急件放樣、樓梯詳圖。交付可編修 DWG + A3 排版 PDF，含 2 次修改。</p>
+            <p class="price-eta">交期 48 小時</p>
+          </div>
+          <div class="cap-item">
+            <div class="cap-code">PLAN B / 3D 互動提案包</div>
+            <h3>NT$ 9,800 <small>/ 戶</small></h3>
+            <p>完整平面配置 DWG + 專屬 3D 互動網頁（手機即可漫遊、切換家具與水電圖層）+ 一頁式估價表，業主提案一看就懂。</p>
+            <p class="price-eta">交期 72 小時</p>
+          </div>
+          <div class="cap-item">
+            <div class="cap-code">PLAN C / 工作室包月外包</div>
+            <h3>NT$ 28,000 <small>/ 月</small></h3>
+            <p>每月 10 張施工圖額度 + 2 戶 3D 互動提案，套用貴公司圖框與圖層標準，優先排程。</p>
+            <p class="price-eta">24 小時優先回覆</p>
+          </div>
+          <div class="cap-item cap-cta">
+            <div class="cap-code">HOW TO ORDER / 如何委託</div>
+            <h3>傳圖即可免費報價</h3>
+            <p>附上草圖或照片、坪數與需要的圖面，2 小時內回覆固定報價與交期。首件可先付 50% 訂金。</p>
+            <div class="hero-actions" style="margin:16px 0 0;">
+              <a href="mailto:topjgapadsup804@gmail.com?subject=%E8%A3%BD%E5%9C%96%E8%A9%A2%E5%83%B9%EF%BC%88DraftPro%EF%BC%89" class="btn btn-ink">Email 傳圖詢價</a>
+              <a href="https://github.com/topjgapadsup804-pixel/ai-cad-studio/issues/new?template=order-quote.yml" class="btn btn-paper" target="_blank" rel="noopener">線上詢價單</a>
+            </div>
+          </div>
+        </div>
+        <p class="price-note">※ 本服務提供建築／室內製圖繪製；涉及結構安全與法規申請之圖說，仍須由執業建築師或技師審核簽證。</p>
       </div>
     </section>
   </main>
