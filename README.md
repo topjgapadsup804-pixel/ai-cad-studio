@@ -43,5 +43,6 @@ Every deliverable follows strict architectural documentation discipline:
 
 ## Contact & Direct Inquiries
 
+- **Upwork (ID-Verified Profile)**: [Hire Bo-Ru Chen on Upwork](https://www.upwork.com/freelancers/~01ee7c866e4cc92b6f)
 - **Email**: [topjgapadsup804@gmail.com](mailto:topjgapadsup804@gmail.com)
 - **Structured Quote Form**: [Open an Order Issue](https://github.com/topjgapadsup804-pixel/ai-cad-studio/issues/new?template=order-quote.yml)

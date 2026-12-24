@@ -18,6 +18,7 @@
 - [Live 3D Interactive Demo (100 m2 / 1,076 sq ft)](https://topjgapadsup804-pixel.github.io/ai-cad-studio/demo.html): Standalone 2D CAD + 3D walkthrough web app in English.
 
 ## Direct Order & Contact
+- Upwork Profile: https://www.upwork.com/freelancers/~01ee7c866e4cc92b6f
 - Email: topjgapadsup804@gmail.com
 - Structured Order Form: https://github.com/topjgapadsup804-pixel/ai-cad-studio/issues/new?template=order-quote.yml
 - Repository: https://github.com/topjgapadsup804-pixel/ai-cad-studio
