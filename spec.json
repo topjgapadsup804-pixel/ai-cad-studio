@@ -1,10 +1,10 @@
 {
-  "name": "DraftPro Studio · 30.2坪標準三房兩廳兩衛",
+  "name": "DraftPro Studio · 100㎡ (1,076 sq ft) 3BR/2BA Floor Plan",
   "height": 2850,
   "phase": "renovate",
   "north": 0,
   "site": {
-    "city": "上海",
+    "city": "London",
     "month": 11
   },
   "style": "modern",
@@ -371,7 +371,7 @@
         6000,
         5800
       ],
-      "name": "客餐厅",
+      "name": "Living & Dining",
       "mat": "marble",
       "wallMat": "latexWarm",
       "ceil": {
@@ -398,7 +398,7 @@
         6000,
         8800
       ],
-      "name": "景观阳台",
+      "name": "Front Balcony",
       "mat": "deck"
     },
     {
@@ -406,7 +406,7 @@
         1900,
         7400
       ],
-      "name": "主卧",
+      "name": "Master Bedroom",
       "mat": "herring",
       "wallMat": "latexWarm",
       "ceil": {
@@ -422,7 +422,7 @@
         950,
         4200
       ],
-      "name": "主卫",
+      "name": "Master Bath",
       "mat": "bath",
       "wallMat": "wallTile",
       "ceil": {
@@ -435,7 +435,7 @@
         2800,
         4200
       ],
-      "name": "公卫",
+      "name": "Guest Bath",
       "mat": "bath",
       "wallMat": "wallTile",
       "ceil": {
@@ -448,7 +448,7 @@
         1900,
         1600
       ],
-      "name": "书房",
+      "name": "Study",
       "mat": "oak",
       "wallMat": "latexSage",
       "ceil": {
@@ -463,7 +463,7 @@
         9800,
         7200
       ],
-      "name": "次卧",
+      "name": "Bedroom 2",
       "mat": "oak",
       "wallMat": "latexWarm",
       "ceil": {
@@ -479,7 +479,7 @@
         9800,
         3000
       ],
-      "name": "厨房",
+      "name": "Kitchen",
       "mat": "bath",
       "wallMat": "wallTile",
       "ceil": {
@@ -492,7 +492,7 @@
         9800,
         850
       ],
-      "name": "生活阳台",
+      "name": "Utility Balcony",
       "mat": "bath"
     }
   ],
@@ -1177,5 +1177,69 @@
       "d": 160
     }
   ],
-  "autoElec": true
+  "autoElec": true,
+  "prices": {
+    "floor.oak": 53,
+    "floor.custom": 65,
+    "floor.walnut": 75,
+    "floor.herring": 91,
+    "floor.tile": 65,
+    "floor.marble": 173,
+    "floor.cement": 105,
+    "floor.carpet": 33,
+    "floor.bath": 62,
+    "floor.terrazzo": 77,
+    "floor.deck": 82,
+    "wall.latexWhite": 18,
+    "wall.latexGrey": 20,
+    "wall.latexSage": 20,
+    "wall.latexWarm": 20,
+    "wall.wallpaper": 27,
+    "wall.wallTile": 63,
+    "wall.woodPanel": 121,
+    "wall.waterproof": 43,
+    "skirting.wood": 10,
+    "skirting.metal": 17,
+    "ceil.paint": 15,
+    "ceil.flat": 44,
+    "ceil.edge": 53,
+    "ceil.cove": 30,
+    "ceil.tray": 68,
+    "ceil.float": 78,
+    "ceil.alu": 49,
+    "ceil.wood": 124,
+    "ceil.cornice": 9,
+    "ceil.curtain": 37,
+    "light.strip": 13,
+    "light.linear": 40,
+    "light.track": 70,
+    "demo.wall": 35,
+    "build.wall": 78,
+    "demo.waste": 444,
+    "door.door": 397,
+    "door.double": 762,
+    "door.sliding": 587,
+    "door.hole": 152,
+    "door.unequal": 1016,
+    "door.folding": 825,
+    "door.pocket": 698,
+    "win.rail": 89,
+    "elec.socket": 38,
+    "elec.light": 21,
+    "elec.weak": 43,
+    "elec.water": 83,
+    "elec.waste": 70,
+    "elec.hvac": 38,
+    "elec.gas": 111,
+    "elec.panel": 302,
+    "elec.weakbox": 143,
+    "cab.tall": 197,
+    "cab.base": 216,
+    "cab.wall": 152,
+    "kit.base": 270,
+    "kit.wall": 175,
+    "kit.top": 206,
+    "kit.tall": 229,
+    "fee.manage": 8
+  }
 }

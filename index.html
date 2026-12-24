@@ -1,18 +1,16 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DraftPro Studio｜免費線上 2D 建築平面圖與 3D 空間設計器</title>
-  <meta name="description" content="免註冊、免登入、免安裝的線上建築平面圖與 3D 空間設計器。內建真實承重與隔間牆厚、台灣坪數雙顯、文公尺（魯班尺）紅字檢核、水電管線透視與 DXF / A3 PDF 施工圖匯出。" />
+  <title>DraftPro Studio — Free Browser 2D CAD &amp; 3D Floor Plan Workspace</title>
+  <meta name="description" content="Free, no-login architectural 2D floor plan and 3D spatial workspace in your browser. Trace floor plan images, check Imperial &amp; Metric dimensions, explore 3D walkthroughs, and export AutoCAD DXF and PDF sets." />
   <link rel="canonical" href="https://topjgapadsup804-pixel.github.io/ai-cad-studio/" />
-  <link rel="alternate" hreflang="zh-Hant" href="https://topjgapadsup804-pixel.github.io/ai-cad-studio/" />
-  <link rel="alternate" hreflang="en" href="https://topjgapadsup804-pixel.github.io/ai-cad-studio/en.html" />
-  <meta property="og:title" content="DraftPro Studio｜免費線上 2D/3D 建築平面空間設計器" />
-  <meta property="og:description" content="打開瀏覽器即可免費繪製標準平面配置、水電管線與 3D 漫遊，內建台灣文公尺、台尺換算與免費 DXF/PDF 匯出。" />
+  <meta property="og:title" content="DraftPro Studio — Free 2D CAD &amp; 3D Floor Plan Workspace" />
+  <meta property="og:description" content="Draw architectural floor plans, trace sketches with two-point scale calibration, walk in 3D, and export DXF &amp; PDF directly in your browser—free, with no login." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://topjgapadsup804-pixel.github.io/ai-cad-studio/" />
-  <meta property="og:image" content="https://topjgapadsup804-pixel.github.io/ai-cad-studio/assets/plan-tw.png" />
+  <meta property="og:image" content="https://topjgapadsup804-pixel.github.io/ai-cad-studio/assets/plan-en.png" />
   <style>
     :root {
       --paper: #F6F4EF;
@@ -25,8 +23,8 @@
       --muted: #78716C;
       --terracotta: #9A4A2B;
       --pine: #234236;
-      --sans: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
-      --serif: "Noto Serif TC", "Songti TC", Georgia, serif;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --serif: Georgia, "Times New Roman", serif;
       --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -35,7 +33,7 @@
       font-family: var(--sans);
       background: var(--paper);
       color: var(--ink);
-      line-height: 1.65;
+      line-height: 1.62;
       -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; text-decoration: none; }
@@ -57,22 +55,17 @@
     }
     .nav { display: flex; align-items: center; gap: 22px; font-size: 0.88rem; color: var(--ink-2); }
     .nav a:hover { color: var(--ink); }
-    .lang-switch {
-      font-family: var(--mono); font-size: 0.76rem; padding: 3px 8px;
-      border: 1px solid var(--rule-strong); border-radius: 2px; color: var(--ink-2);
-    }
-    .lang-switch:hover { border-color: var(--ink); background: var(--vellum); }
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center;
-      padding: 11px 20px; border-radius: 3px; font-weight: 600; font-size: 0.9rem;
+      padding: 11px 20px; border-radius: 3px; font-weight: 600; font-size: 0.88rem;
       border: 1px solid var(--ink); cursor: pointer; transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
     }
     .btn-ink { background: var(--ink); color: var(--vellum); }
     .btn-ink:hover { background: #2E2D2A; border-color: #2E2D2A; }
     .btn-paper { background: var(--vellum); color: var(--ink); border-color: var(--rule-strong); }
     .btn-paper:hover { border-color: var(--ink); background: #fff; }
-    .btn-sm { padding: 7px 14px; font-size: 0.82rem; }
+    .btn-sm { padding: 7px 14px; font-size: 0.8rem; }
 
     .hero { padding: 64px 0 72px; border-bottom: 1px solid var(--rule); }
     .hero-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: start; }
@@ -83,11 +76,11 @@
     }
     .spec-kicker::before { content: ""; width: 22px; height: 1px; background: var(--terracotta); }
     .hero h1 {
-      font-family: var(--serif); font-weight: 700;
-      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
-      line-height: 1.28; letter-spacing: -0.01em; margin-bottom: 20px; color: var(--ink);
+      font-family: var(--serif); font-weight: 400;
+      font-size: clamp(1.95rem, 3.3vw, 2.75rem);
+      line-height: 1.18; letter-spacing: -0.015em; margin-bottom: 20px; color: var(--ink);
     }
-    .hero-lead { font-size: 0.98rem; color: var(--ink-2); margin-bottom: 28px; line-height: 1.75; }
+    .hero-lead { font-size: 0.98rem; color: var(--ink-2); margin-bottom: 28px; line-height: 1.7; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 36px; }
     .spec-strip {
       border-top: 1px solid var(--rule-strong); padding-top: 20px;
@@ -103,7 +96,7 @@
     }
     .sheet-tabs { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: 2px; overflow: hidden; background: var(--vellum); }
     .sheet-tabs button {
-      border: none; background: transparent; padding: 4px 11px; font-size: 0.76rem;
+      border: none; background: transparent; padding: 4px 11px; font-size: 0.75rem;
       font-weight: 600; color: var(--ink-2); cursor: pointer; font-family: var(--sans);
     }
     .sheet-tabs button.active { background: var(--ink); color: var(--vellum); }
@@ -123,7 +116,7 @@
     section { padding: 72px 0; border-bottom: 1px solid var(--rule); }
     .sec-head { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; align-items: end; margin-bottom: 40px; }
     .sec-num { font-family: var(--mono); font-size: 0.76rem; color: var(--terracotta); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; }
-    .sec-title { font-family: var(--serif); font-size: clamp(1.45rem, 2.5vw, 1.95rem); line-height: 1.3; color: var(--ink); }
+    .sec-title { font-family: var(--serif); font-weight: 400; font-size: clamp(1.55rem, 2.6vw, 2.1rem); line-height: 1.25; color: var(--ink); }
     .sec-desc { color: var(--ink-2); font-size: 0.94rem; }
 
     .cap-grid {
@@ -131,9 +124,7 @@
       border-top: 2px solid var(--ink); border-left: 1px solid var(--rule);
       background: var(--vellum);
     }
-    .cap-item {
-      padding: 28px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
-    }
+    .cap-item { padding: 28px; border-right: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
     .cap-code { font-family: var(--mono); font-size: 0.74rem; color: var(--terracotta); margin-bottom: 6px; }
     .cap-item h3 { font-size: 1.05rem; margin-bottom: 8px; }
     .cap-item p { font-size: 0.88rem; color: var(--ink-2); line-height: 1.7; }
@@ -150,7 +141,7 @@
     summary { font-weight: 600; font-size: 0.94rem; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
     summary::-webkit-details-marker { display: none; }
     summary::after { content: "+"; font-family: var(--mono); font-size: 1rem; color: var(--muted); }
-    details[open] summary::after { content: "−"; }
+    details[open] summary::after { content: "-"; }
     details p { margin-top: 10px; font-size: 0.88rem; color: var(--ink-2); max-width: 62ch; }
 
     .price-grid h3 { font-family: var(--serif); font-size: 1.45rem; margin-bottom: 10px; }
@@ -159,9 +150,9 @@
     .cap-cta { background: var(--paper-tint); }
     .price-note { margin-top: 18px; font-size: 0.8rem; color: var(--muted); }
     .sample-title { font-family: var(--serif); font-size: 1.2rem; margin-bottom: 8px; }
-    .sample-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 16px; align-items: start; }
-    .sample-grid img { width: 100%; display: block; background: #fff; }
-    @media (max-width: 920px) { .sample-grid { grid-template-columns: 1fr; } }
+    .board-stack { display: grid; gap: 20px; margin-top: 16px; }
+    .board-card img { width: 100%; display: block; background: #181a1f; }
+    .board-card span { display: block; padding: 10px 14px; font-size: 0.84rem; color: var(--ink-2); border-top: 1px solid var(--rule); }
     .case-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .case-card { display: block; }
     .case-card img { width: 100%; display: block; background: #fff; }
@@ -173,7 +164,7 @@
 
     @media (max-width: 920px) {
       .hero-grid, .sec-head, .cap-grid, .split-2 { grid-template-columns: 1fr; gap: 28px; }
-      .brand-sub, .nav a:not(.lang-switch):not(.btn) { display: none; }
+      .brand-sub, .nav a:not(.btn) { display: none; }
       .sheet-titleblock { grid-template-columns: 1fr 1fr; }
     }
   </style>
@@ -186,11 +177,10 @@
         <span class="brand-sub">OPEN ARCHITECTURAL 2D/3D PLANNER</span>
       </div>
       <nav class="nav">
-        <a href="#features">核心功能</a>
-        <a href="#guide">使用方式</a>
-        <a href="#service">代客製圖</a>
-        <a href="en.html" class="lang-switch">EN</a>
-        <a href="demo.html" class="btn btn-ink btn-sm">開啟免費設計器</a>
+        <a href="#features">Capabilities</a>
+        <a href="#guide">How It Works</a>
+        <a href="#service">Drafting Service</a>
+        <a href="demo.html" class="btn btn-ink btn-sm">Launch Free Workspace</a>
       </nav>
     </div>
   </header>
@@ -199,27 +189,27 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="spec-kicker">FREE · NO LOGIN · DWG/DXF &amp; 3D WEBGL</div>
-          <h1>免註冊、免安裝，直接在瀏覽器繪製標準建築平面圖與 3D 空間</h1>
+          <div class="spec-kicker">FREE &middot; NO LOGIN &middot; DWG/DXF &amp; 3D WEBGL</div>
+          <h1>Free Browser 2D CAD &amp; 3D Floor Plan Workspace &mdash; No Account Required</h1>
           <p class="hero-lead">
-            專為屋主、室內設計與工程現場打造的開放式平面規劃工具。點開即畫，支援底圖描繪與兩點比例尺校正、台灣坪數與文公尺（魯班尺）紅字檢核、水電管線透視，以及全功能免費匯出 DXF 與 A3 施工圖冊。
+            Open your browser and start drafting immediately. Trace floor plan photos with two-point scale calibration, edit true bearing and partition wall thicknesses, explore 3D walkthroughs and MEP routing, and export AutoCAD DXF and PDF drawing sets for free.
           </p>
           <div class="hero-actions">
-            <a href="demo.html" class="btn btn-ink">立即開啟 2D/3D 設計器</a>
-            <a href="#service" class="btn btn-paper">委託代客製圖</a>
+            <a href="demo.html" class="btn btn-ink">Launch 2D/3D Workspace</a>
+            <a href="#service" class="btn btn-paper">Hire Us to Draft It</a>
           </div>
           <dl class="spec-strip">
             <div class="spec-cell">
-              <dt>免登入直接畫</dt>
-              <dd>可載入 30.2 坪標準範例，或一鍵新建空白圖紙開始繪製</dd>
+              <dt>No Sign-Up</dt>
+              <dd>Explore the 1,076 sq ft sample or start a blank canvas instantly</dd>
             </div>
             <div class="spec-cell">
-              <dt>台灣文公尺・坪數</dt>
-              <dd>門公尺與丁蘭尺即時吉凶檢核、台尺換算與 m²／坪雙顯</dd>
+              <dt>Metric &amp; Imperial</dt>
+              <dd>Live mm / cm / ft-in scale converter and dual m&sup2; / sq ft area</dd>
             </div>
             <div class="spec-cell">
-              <dt>全功能開放匯出</dt>
-              <dd>AutoCAD DXF、A3 PDF、工程預算 CSV、3D 渲染與全景皆免費</dd>
+              <dt>Full Open Exports</dt>
+              <dd>AutoCAD DXF, PDF sets, CSV takeoff, 3D renders &amp; 720&deg; pano</dd>
             </div>
           </dl>
         </div>
@@ -227,19 +217,19 @@
         <div class="sheet-frame">
           <div class="sheet-bar">
             <div class="sheet-tabs" role="tablist">
-              <button type="button" class="active" data-plate="assets/plan-tw.png" data-alt="30.2 坪標準三房兩廳兩衛 2D 建築平面配置圖">2D 平面配置圖</button>
-              <button type="button" data-plate="assets/maquette-3d.png" data-alt="30.2 坪標準三房兩廳兩衛 3D 剖視建築模型">3D 剖視模型</button>
+              <button type="button" class="active" data-plate="assets/plan-en.png" data-alt="100 sqm 3BR/2BA Architectural 2D Floor Plan">2D Floor Plan</button>
+              <button type="button" data-plate="assets/maquette-3d.png" data-alt="100 sqm 3BR/2BA Architectural 3D Cutaway Maquette">3D Cutaway Model</button>
             </div>
-            <a href="demo.html" class="sheet-open">進入實機畫布 ↗</a>
+            <a href="demo.html" class="sheet-open">Launch Workspace &#8599;</a>
           </div>
           <div class="sheet-canvas">
-            <img id="heroPlateImg" src="assets/plan-tw.png" alt="30.2 坪標準三房兩廳兩衛 2D 建築平面配置圖" />
+            <img id="heroPlateImg" src="assets/plan-en.png" alt="100 sqm 3BR/2BA Architectural 2D Floor Plan" />
           </div>
           <div class="sheet-titleblock">
-            <div>SHEET NO.<strong>A-101 / 住宅標準層範例</strong></div>
-            <div>NET AREA<strong>100.01 m² (30.2 坪)</strong></div>
-            <div>ACCESS<strong>100% FREE · NO LOGIN</strong></div>
-            <div>SCALE / UNIT<strong>1:50 (MM)</strong></div>
+            <div>SHEET NO.<strong>A-101 / 3BR-2BA SAMPLE</strong></div>
+            <div>NET AREA<strong>100.01 m&sup2; (1,076 SQ FT)</strong></div>
+            <div>ACCESS<strong>100% FREE &middot; NO LOGIN</strong></div>
+            <div>SCALE / UNIT<strong>1:50 (MM / FT-IN)</strong></div>
           </div>
         </div>
       </div>
@@ -250,31 +240,31 @@
         <div class="sec-head">
           <div>
             <div class="sec-num">01 / Capabilities</div>
-            <h2 class="sec-title">完整室內規劃與施工圖功能，全面免費開放</h2>
+            <h2 class="sec-title">Complete floor plan, MEP &amp; 3D tools &mdash; completely open</h2>
           </div>
-          <p class="sec-desc">所有檔案皆於您的本機瀏覽器運算與儲存，無需建立帳號，也不限制空白專案與圖紙匯出次數。</p>
+          <p class="sec-desc">Everything runs locally in your browser with zero paywalls, zero sign-up barriers, and full file ownership.</p>
         </div>
 
         <div class="cap-grid">
           <div class="cap-item">
             <div class="cap-code">01 / CAD GEOMETRY &amp; UNDERLAY</div>
-            <h3>真實牆厚繪製與底圖比例尺描圖</h3>
-            <p>區分結構承重牆（240/200mm）與輕質隔間牆（120mm），支援匯入格局圖照片進行兩點比例尺校正，對齊原圖精準描繪門窗與尺寸。</p>
+            <h3>True Wall Thicknesses &amp; Underlay Tracing</h3>
+            <p>Distinguish structural bearing walls (240/200mm) from interior partitions (120mm). Import any floor plan image and calibrate exact scale with two clicks.</p>
           </div>
           <div class="cap-item">
-            <div class="cap-code">02 / TAIWAN LU BAN RULER &amp; PING</div>
-            <h3>台灣文公尺（魯班尺）、台尺與坪數雙顯</h3>
-            <p>內建陽宅門公尺（42.96cm）與丁蘭尺（38.88cm），選取畫布門窗或櫃體即顯示紅黑字吉凶，並可一鍵將門窗寬度調整為鄰近紅字吉數。</p>
+            <div class="cap-code">02 / IMPERIAL &amp; METRIC SCALE</div>
+            <h3>Live ft-in Converter &amp; Dual Area Readout</h3>
+            <p>Inspect any selected door, window, or cabinet in millimeters, centimeters, and architectural feet-inches, with one-click standard ADA doorway presets.</p>
           </div>
           <div class="cap-item">
             <div class="cap-code">03 / 3D WALKTHROUGH &amp; MEP X-RAY</div>
-            <h3>即時 3D 漫遊、水電管線透視與寫實渲染</h3>
-            <p>2D 平面與 3D 模型即時同步，支援鳥瞰、第一人稱漫遊、強弱電與給排水管線 3D 透視、日照模擬、光線追蹤渲染與 720° 全景圖。</p>
+            <h3>Real-Time 3D Walk, MEP Routing &amp; Path Tracing</h3>
+            <p>Toggle between 2D plan, split view, and 3D cutaway or first-person walkthrough with electrical/plumbing X-ray, sunlight study, path tracing, and 720&deg; panoramas.</p>
           </div>
           <div class="cap-item">
-            <div class="cap-code">04 / OPEN EXPORTS &amp; COST TAKEOFF</div>
-            <h3>免費匯出 AutoCAD DXF、A3 PDF 與預算明細</h3>
-            <p>支援輸出標準三道／四道尺寸與水電點位 DXF、整套 A3 施工圖冊 PDF，以及內建台灣裝修參考單價的工程數量表（CSV）。</p>
+            <div class="cap-code">04 / OPEN EXPORTS</div>
+            <h3>Free AutoCAD DXF, PDF Sets &amp; CSV Takeoff</h3>
+            <p>Export layered DXF drawings (architectural, interior, and MEP), plot-ready construction PDF sets, and itemized quantity takeoff spreadsheets directly to your machine.</p>
           </div>
         </div>
       </div>
@@ -284,27 +274,27 @@
       <div class="wrap split-2">
         <div>
           <div class="sec-num">02 / Quick Start</div>
-          <h2 class="sec-title" style="margin-bottom:24px;">三步驟開始規劃空間</h2>
+          <h2 class="sec-title" style="margin-bottom:24px;">Start in three steps</h2>
           <ol class="steps-list">
             <li>
               <span class="step-no">01</span>
               <div>
-                <h3>開啟設計器或新建空白圖紙</h3>
-                <p>點開即可直接試玩 30.2 坪標準三房兩廳範例，或點擊頂部「+ 新建空白圖紙」與「匯入底圖描圖」畫自己的家。</p>
+                <h3>Open Sample or Blank Canvas</h3>
+                <p>Explore the pre-built 1,076 sq ft 3BR/2BA residence, or click "+ Blank Plan" / "Trace Underlay" in the top bar to draft your own space immediately.</p>
               </div>
             </li>
             <li>
               <span class="step-no">02</span>
               <div>
-                <h3>配置隔間、門窗、家具與水電點位</h3>
-                <p>拖曳配置家具與系統櫃，透過「文公尺・台尺」檢核門窗尺寸，並切換平面、水電、天花與鋪裝圖層檢查動線。</p>
+                <h3>Draft Walls, Furniture &amp; MEP</h3>
+                <p>Place doors, windows, furniture, and electrical/plumbing points across dedicated layout, ceiling, flooring, and demolition layers.</p>
               </div>
             </li>
             <li>
               <span class="step-no">03</span>
               <div>
-                <h3>3D 漫遊檢視與免費匯出圖紙</h3>
-                <p>切換 3D 視角確認空間比例與採光，完成後可直接下載 DXF、A3 PDF、PNG 或 JSON 檔案留存於本機。</p>
+                <h3>Inspect in 3D &amp; Export Locally</h3>
+                <p>Walk through your layout in 3D and export editable DXF, PDF, PNG, CSV, or backup `.json` project files with zero restrictions.</p>
               </div>
             </li>
           </ol>
@@ -312,19 +302,19 @@
 
         <div>
           <div class="sec-num">03 / Notes</div>
-          <h2 class="sec-title" style="margin-bottom:24px;">使用說明</h2>
+          <h2 class="sec-title" style="margin-bottom:24px;">Good to Know</h2>
           <div class="faq-stack">
             <details open>
-              <summary>需要註冊帳號或付費才能匯出 DXF 與 PDF 嗎？</summary>
-              <p>目前全面免費開放，無需註冊或登入，所有 2D/3D 編輯、文公尺檢核、DXF、A3 PDF、預算 CSV 與渲染匯出皆可直接使用。</p>
+              <summary>Do I need an account or subscription to export DXF and PDF?</summary>
+              <p>No. Login and paywalls are disabled&mdash;every editing, 3D visualization, and CAD/PDF export feature is free and open to use.</p>
             </details>
             <details>
-              <summary>我畫好的檔案會儲存在哪裡？</summary>
-              <p>設計器會自動暫存於您的瀏覽器本機空間，建議完成後透過右上角「更多 ⋯ → 導出方案文件 (.json)」備份檔案到電腦，隨時可重新匯入編輯。</p>
+              <summary>Where are my floor plans saved?</summary>
+              <p>Projects auto-save in your browser's local storage. Use "More &rarr; Export Project (.json)" anytime to save a portable backup file to your computer.</p>
             </details>
             <details>
-              <summary>手機或平板可以操作嗎？</summary>
-              <p>手機與平板可直接瀏覽 2D 配置與 3D 漫遊；若要進行精細畫牆、標註與底圖校正，建議使用電腦瀏覽器搭配滑鼠操作。</p>
+              <summary>Does it work on mobile devices?</summary>
+              <p>Mobile and tablet browsers can view 2D plans and 3D walkthroughs; for detailed wall drafting and scale tracing, a desktop browser with a mouse is recommended.</p>
             </details>
           </div>
         </div>
@@ -336,136 +326,92 @@
         <div class="sec-head">
           <div>
             <div class="sec-num">04 / Drafting Service</div>
-            <h2 class="sec-title">沒時間自己畫？交給我們代客製圖</h2>
+            <h2 class="sec-title">No time to draw it yourself? Hire us to draft it.</h2>
           </div>
-          <p class="sec-desc">傳來手繪草圖、建商格局圖、舊圖掃描或 PDF，我們依建築製圖規範（標準圖層、A3 出圖字高、標註樣式）繪製成可編修的 AutoCAD DWG。先看預覽確認無誤，再結清尾款。</p>
+          <p class="sec-desc">Send a hand sketch, developer brochure plan, old scan or PDF. We redraw it as an editable AutoCAD DWG or Revit BIM model (Imperial ft/in ARCH D or Metric mm/m) with standard layers, schedules, and 3D visuals. Review the preview first, pay the balance after you approve it.</p>
         </div>
 
         <div class="cap-grid price-grid">
           <div class="cap-item">
-            <div class="cap-code">PLAN A / 單圖快出</div>
-            <h3>NT$ 3,500 <small>起 / 張</small></h3>
-            <p>舊圖翻新、急件放樣、樓梯詳圖。交付可編修 DWG + A3 排版 PDF，含 2 次修改。</p>
-            <p class="price-eta">交期 48 小時</p>
+            <div class="cap-code">PLAN A / SINGLE SHEET</div>
+            <h3>$120 <small>USD from / sheet</small></h3>
+            <p>Redraws, as-built cleanup, Imperial ARCH D or Metric A3 sheets. Editable DWG + plot-ready PDF, 2 revisions included.</p>
+            <p class="price-eta">48-hour delivery</p>
           </div>
           <div class="cap-item">
-            <div class="cap-code">PLAN B / 3D 互動提案包</div>
-            <h3>NT$ 9,800 <small>/ 戶</small></h3>
-            <p>完整平面配置 DWG + 專屬 3D 互動網頁（手機即可漫遊、切換家具與水電圖層）+ 一頁式估價表，業主提案一看就懂。</p>
-            <p class="price-eta">交期 72 小時</p>
+            <div class="cap-code">PLAN B / 3D PRESENTATION PACK</div>
+            <h3>$300 <small>USD / unit</small></h3>
+            <p>Full layout DWG + a private interactive 3D web walkthrough (phone friendly, toggle furniture and MEP layers) + quantity takeoff.</p>
+            <p class="price-eta">72-hour delivery</p>
           </div>
           <div class="cap-item">
-            <div class="cap-code">PLAN C / 工作室包月外包</div>
-            <h3>NT$ 28,000 <small>/ 月</small></h3>
-            <p>每月 10 張施工圖額度 + 2 戶 3D 互動提案，套用貴公司圖框與圖層標準，優先排程。</p>
-            <p class="price-eta">24 小時優先回覆</p>
+            <div class="cap-code">PLAN C / STUDIO RETAINER</div>
+            <h3>$890 <small>USD / month</small></h3>
+            <p>10 drawing sheets + 2 interactive 3D presentations per month, drawn to your firm's title block and layer standard, priority queue.</p>
+            <p class="price-eta">24-hour priority response</p>
           </div>
           <div class="cap-item cap-cta">
-            <div class="cap-code">HOW TO ORDER / 如何委託</div>
-            <h3>傳圖即可免費報價</h3>
-            <p>附上草圖或照片、坪數與需要的圖面，2 小時內回覆固定報價與交期。首件可先付 50% 訂金。</p>
+            <div class="cap-code">HOW TO ORDER</div>
+            <h3>Send your plan for a free quote</h3>
+            <p>Attach a sketch or photo, the floor area, and the sheets you need. You get a fixed price and delivery date within 2 hours. 50% deposit on the first order.</p>
             <div class="hero-actions" style="margin:16px 0 0;">
-              <a href="mailto:topjgapadsup804@gmail.com?subject=%E8%A3%BD%E5%9C%96%E8%A9%A2%E5%83%B9%EF%BC%88DraftPro%EF%BC%89" class="btn btn-ink">Email 傳圖詢價</a>
-              <a href="https://github.com/topjgapadsup804-pixel/ai-cad-studio/issues/new?template=order-quote.yml" class="btn btn-paper" target="_blank" rel="noopener">線上詢價單</a>
+              <a href="mailto:topjgapadsup804@gmail.com?subject=Drafting%20quote%20(DraftPro)" class="btn btn-ink">Email Your Plan</a>
+              <a href="https://github.com/topjgapadsup804-pixel/ai-cad-studio/issues/new?template=order-quote.yml" class="btn btn-paper" target="_blank" rel="noopener">Online Quote Form</a>
             </div>
           </div>
         </div>
-        <p class="price-note">※ 本服務提供建築／室內製圖繪製；涉及結構安全與法規申請之圖說，仍須由執業建築師或技師審核簽證。</p>
+        <p class="price-note">Drafting service only: drawings for structural safety or permit submission must be reviewed and stamped by a licensed architect or engineer.</p>
 
         <div class="sample-block">
-          <div class="sec-num" style="margin-top:48px;">交件範例 / Sample Deliverable</div>
-          <h3 class="sample-title">A-101 平面配置圖（A3・1/50）— 實際交付的 AutoCAD 圖面</h3>
-          <p class="sec-desc" style="margin-bottom:20px;">標準圖層、牆體材質填充、門扇開啟線、四邊三道尺寸、房間淨面積（m² / 坪）、A3 標題欄。交付可編修 DWG 與本 PDF。</p>
-          <div class="sample-grid">
-            <a href="assets/DraftPro-A101-sample.pdf" target="_blank" rel="noopener" class="sheet-frame sample-main">
-              <img src="assets/sheet-a101.png" alt="A-101 平面配置圖 A3 出圖範例" loading="lazy" />
+          <div class="sec-num" style="margin-top:48px;">Before / After Technical Proof</div>
+          <h3 class="sample-title">1:1 Geometrically Coordinated Workflow &mdash; Sketch to CAD, CAD to BIM, Clay to ArchViz</h3>
+          <p class="sec-desc" style="margin-bottom:20px;">Illustrative residential samples demonstrating exact geometric alignment across field redlines, US Imperial ARCH D 24&quot;&times;36&quot; AutoCAD sheets, 3D BIM LOD 300 cutaways, and 48-hour commercial interior renderings.</p>
+
+          <div class="board-stack">
+            <a href="assets/samples/DraftPro-A101-Imperial-Sample.pdf" target="_blank" rel="noopener" class="sheet-frame board-card">
+              <img src="assets/samples/01_BeforeAfter_Sketch_to_Imperial_CAD.jpg" alt="Before and After: Field sketch and redlines converted to US Imperial AutoCAD ARCH D sheet with schedule" loading="lazy" />
+              <span>01 &middot; Field Survey Sketch &rarr; US Imperial AutoCAD ARCH D (24&quot;&times;36&quot;, 1/4&quot;=1'-0&quot;) with Door &amp; Window Schedule (click for PDF)</span>
             </a>
-            <div class="sheet-frame sample-detail">
-              <img src="assets/sheet-a101-detail.png" alt="平面圖局部放大：牆體填充、門扇、尺寸標註與面積" loading="lazy" />
-            </div>
-          </div>
-          <h3 class="sample-title" style="margin-top:28px;">A-201 四向立面圖（A3・1/100）— 由同一份平面自動產生</h3>
-          <a href="assets/DraftPro-A201-sample.pdf" target="_blank" rel="noopener" class="sheet-frame" style="display:block;max-width:760px;">
-            <img src="assets/sheet-a201.png" alt="A-201 四向立面圖 A3 出圖範例" loading="lazy" style="width:100%;display:block;background:#fff;" />
-          </a>
-          <div class="hero-actions" style="margin-top:16px;">
-            <a href="assets/DraftPro-A101-sample.pdf" class="btn btn-paper" target="_blank" rel="noopener">下載平面圖 PDF</a>
-            <a href="assets/DraftPro-A201-sample.pdf" class="btn btn-paper" target="_blank" rel="noopener">下載立面圖 PDF</a>
+            <a href="assets/samples/Exact_1to1_3D_BIM_Cutaway.jpg" target="_blank" rel="noopener" class="sheet-frame board-card">
+              <img src="assets/samples/02_BeforeAfter_CAD_to_BIM_LOD300.jpg" alt="Before and After: 2D CAD floor plan converted to 1:1 coordinated 3D BIM LOD 300 section-box cutaway" loading="lazy" />
+              <span>02 &middot; 2D CAD Floor Plan &rarr; 1:1 Coordinated 3D BIM Section-Box Model (LOD 300, RVT / IFC / SKP)</span>
+            </a>
+            <a href="assets/samples/03_BeforeAfter_WhiteModel_to_ArchViz.jpg" target="_blank" rel="noopener" class="sheet-frame board-card">
+              <img src="assets/samples/03_BeforeAfter_WhiteModel_to_ArchViz.jpg" alt="Before and After: Raw clay massing viewport transformed into 48-hour commercial interior ArchViz render" loading="lazy" />
+              <span>03 &middot; Raw Clay Massing Viewport &rarr; 48-Hour Commercial ArchViz Visualization (pixel-exact alignment)</span>
+            </a>
           </div>
 
-          <div class="sec-num" style="margin-top:48px;">示意案例 / Drafting Samples</div>
-          <h3 class="sample-title">複雜格局也能出圖：大平層、五房、三層別墅</h3>
-          <p class="sec-desc" style="margin-bottom:20px;">以下為依參考格局重新繪製的製圖示意，非實際業主委託案件。展示 L 形與凹凸外牆的分段尺寸、雙開門與推拉門、U 形樓梯（上 / 下）、挑空、陽台與庭院。點圖開啟 PDF。</p>
+          <div class="hero-actions" style="margin-top:20px;">
+            <a href="assets/samples/DraftPro-A101-Imperial-Sample.pdf" class="btn btn-paper" target="_blank" rel="noopener">Download Imperial A-101 PDF</a>
+            <a href="demo.html" class="btn btn-ink">Open Interactive 3D Demo &#8599;</a>
+          </div>
+
+          <div class="sec-num" style="margin-top:48px;">Whole Buildings &amp; BIM (IFC4)</div>
+          <h3 class="sample-title">Multi-Storey Townhouses, Apartments &amp; Villas &mdash; Editable IFC4 BIM Models</h3>
+          <p class="sec-desc" style="margin-bottom:20px;">Parametric whole-building BIM samples exported directly to open IFC4 format with coordinated storeys, structural walls, slabs, doors, windows, rooms, and stairs. Download and inspect in Revit, Archicad, or BlenderBIM.</p>
           <div class="case-grid">
-            <a href="assets/cases/case-flat-4br-plan.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/case-flat-4br-plan.png" alt="大平層四房含傭人房 平面配置圖示意" loading="lazy" />
-              <span>大平層 四房＋傭人房・17 個空間・1/100</span>
-            </a>
-            <a href="assets/cases/case-5br-plan.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/case-5br-plan.png" alt="五房三衛 平面配置圖示意" loading="lazy" />
-              <span>五房三衛・凹凸外牆・1/100</span>
-            </a>
-            <a href="assets/cases/case-villa-2f-plan.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/case-villa-2f-plan.png" alt="三層別墅 二層平面圖示意（樓梯、挑空）" loading="lazy" />
-              <span>三層別墅 二層・樓梯／挑空／露台・1/100</span>
-            </a>
-            <a href="assets/cases/case-villa-elev.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/case-villa-elev.png" alt="三層別墅 立面圖示意" loading="lazy" />
-              <span>別墅 一層四向立面・退縮面・1/150</span>
-            </a>
-          </div>
-
-          <div class="sec-num" style="margin-top:40px;">方案 B 交付物 / 3D Interactive Model</div>
-          <h3 class="sample-title">同一份平面自動產生的 3D 互動網頁</h3>
-          <p class="sec-desc" style="margin-bottom:16px;">與上方大平層施工圖同一份資料產生：單一 HTML 檔、免安裝，手機或電腦開啟即可 2D / 3D 切換、鳥瞰與第一人稱漫遊、切換管線圖層。檔案約 2 MB，首次開啟需數秒載入。</p>
-          <a href="assets/cases/case-flat-4br-3d.html" target="_blank" rel="noopener" class="sheet-frame case-card" style="max-width:760px;">
-            <img src="assets/cases/case-flat-4br-3d.png" alt="大平層四房 3D 互動模型鳥瞰" loading="lazy" />
-            <span>大平層 四房＋傭人房・3D 鳥瞰（點擊開啟互動模型）</span>
-          </a>
-
-          <div class="sec-num" style="margin-top:48px;">整棟建築範本 / Whole Buildings &amp; BIM</div>
-          <h3 class="sample-title">透天厝與別墅：逐層平面、整棟立面、BIM 模型（IFC 格式）</h3>
-          <p class="sec-desc" style="margin-bottom:20px;">參數化範本（面寬、深度、樓層數、陽台可調）與示意案例。每層平面附門窗編號與 U 形樓梯；整棟立面各層疊合、退縮陽台與屋頂女兒牆自動處理；同一份資料輸出 IFC4 格式的建築資訊模型，包含樓層、牆、樓板、門窗、房間與樓梯。</p>
-          <div class="case-grid">
-            <a href="assets/cases/tpl-th5-elev.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/tpl-th5-elev.png" alt="五層透天厝 整棟四向立面圖" loading="lazy" />
-              <span>五層透天厝 6.5×16m・整棟四向立面・前陽台退縮</span>
-            </a>
             <a href="assets/cases/tpl-th5-render.jpg" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/tpl-th5-render.jpg" alt="五層透天厝 3D 渲染圖" loading="lazy" />
-              <span>同一棟 BIM 模型的 3D 渲染圖・<em>下載 IFC 見下方</em></span>
-            </a>
-            <a href="assets/cases/tpl-th5-1f-plan.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/tpl-th5-1f-plan.png" alt="五層透天厝 一樓平面" loading="lazy" />
-              <span>1F 車庫店面＋餐廚・樓梯「上」・門窗編號</span>
-            </a>
-            <a href="assets/cases/case-villa-building-elev.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/case-villa-building-elev.png" alt="三層別墅 整棟立面圖" loading="lazy" />
-              <span>三層別墅・整棟立面（車庫屋頂女兒牆、退縮面）</span>
-            </a>
-          </div>
-          <div class="case-grid" style="margin-top:16px;">
-            <a href="assets/cases/tpl-apt5-2f-plan.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/tpl-apt5-2f-plan.png" alt="五層公寓 一梯兩戶 標準層平面" loading="lazy" />
-              <span>五層公寓 一梯兩戶 16×10m・標準層（兩戶鏡射、13 個空間）</span>
+              <img src="assets/cases/tpl-th5-render.jpg" alt="Five-storey townhouse BIM model render" loading="lazy" />
+              <span>Five-storey townhouse (6.5 &times; 16 m) &mdash; rendered from IFC4 BIM model</span>
             </a>
             <a href="assets/cases/tpl-apt5-render.jpg" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/tpl-apt5-render.jpg" alt="五層公寓 3D 渲染圖" loading="lazy" />
-              <span>公寓 BIM 模型的 3D 渲染圖・10 戶、65 個空間</span>
-            </a>
-            <a href="assets/cases/tpl-apt5-elev.pdf" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/tpl-apt5-elev.png" alt="五層公寓 整棟立面" loading="lazy" />
-              <span>公寓 整棟四向立面</span>
+              <img src="assets/cases/tpl-apt5-render.jpg" alt="Five-storey apartment block BIM model render" loading="lazy" />
+              <span>Five-storey apartment block (10 units, 65 spaces) &mdash; IFC4 BIM model</span>
             </a>
             <a href="assets/cases/case-villa-render.jpg" target="_blank" rel="noopener" class="sheet-frame case-card">
-              <img src="assets/cases/case-villa-render.jpg" alt="三層別墅 3D 渲染圖" loading="lazy" />
-              <span>三層別墅 BIM 模型的 3D 渲染圖・車庫、露台、庭院圍牆</span>
+              <img src="assets/cases/case-villa-render.jpg" alt="Three-storey villa BIM model render" loading="lazy" />
+              <span>Three-storey villa with garage, terrace &amp; courtyard &mdash; IFC4 BIM model</span>
+            </a>
+            <a href="assets/cases/case-flat-4br-3d.png" target="_blank" rel="noopener" class="sheet-frame case-card">
+              <img src="assets/cases/case-flat-4br-3d.png" alt="Large four-bedroom flat 3D cutaway bird's-eye view" loading="lazy" />
+              <span>Large 4-bedroom residence &mdash; 3D interior cutaway presentation</span>
             </a>
           </div>
           <div class="hero-actions" style="margin-top:16px;">
-            <a href="assets/cases/tpl-th5.ifc" class="btn btn-paper" download>下載 五層透天厝 IFC</a>
-            <a href="assets/cases/tpl-apt5.ifc" class="btn btn-paper" download>下載 五層公寓 IFC</a>
-            <a href="assets/cases/case-villa.ifc" class="btn btn-paper" download>下載 三層別墅 IFC</a>
+            <a href="assets/cases/tpl-th5.ifc" class="btn btn-paper" download>Download Townhouse IFC4</a>
+            <a href="assets/cases/tpl-apt5.ifc" class="btn btn-paper" download>Download Apartment IFC4</a>
+            <a href="assets/cases/case-villa.ifc" class="btn btn-paper" download>Download Villa IFC4</a>
           </div>
         </div>
       </div>
@@ -474,11 +420,11 @@
 
   <footer>
     <div class="wrap foot-row">
-      <span>DraftPro Studio · Open Architectural 2D/3D Floor Plan Workspace</span>
+      <span>DraftPro Studio &middot; Open Architectural 2D/3D Floor Plan Workspace</span>
       <span>
-        <a href="demo.html">繁體 3D 設計器</a> ·
-        <a href="demo-en.html">English 3D Workspace</a> ·
-        <a href="en.html">English</a>
+        <a href="demo.html">Interactive 3D Workspace</a> &middot;
+        <a href="#service">Drafting Service</a> &middot;
+        <a href="mailto:topjgapadsup804@gmail.com">topjgapadsup804@gmail.com</a>
       </span>
     </div>
   </footer>
